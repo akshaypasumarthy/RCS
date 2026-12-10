@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+data/raw/*.osm
+data/raw/*.gpkg
+data/raw/*.graphml
+scenarios/*.net.xml
+scenarios/*.rou.xml
+scenarios/*.sumocfg
+results/*.xml
+.DS_Store
+.vscode/
+.idea/
