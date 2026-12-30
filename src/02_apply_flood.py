@@ -7,8 +7,10 @@ Run from the RCS repository root:
 Inputs:
     data/raw/trier_edges.gpkg
     data/raw/hq100_trier_bbox.geojson (downloaded if missing)
+    data/raw/hazard_landslide.geojson
 Output:
     data/processed/hq100_road_exposure.csv
+    data/processed/landslide_road_exposure.csv
 
 This measures geometric exposure, NOT confirmed road closures.
 """
@@ -25,7 +27,9 @@ RAW_DIR = Path("data/raw")
 PROCESSED_DIR = Path("data/processed")
 ROADS_FILE = RAW_DIR / "trier_edges.gpkg"
 FLOOD_FILE = RAW_DIR / "hq100_trier_bbox.geojson"
-OUTPUT_FILE = PROCESSED_DIR / "hq100_road_exposure.csv"
+LANDSLIDE_FILE = RAW_DIR / "hazard_landslide.geojson"
+FLOOD_OUTPUT_FILE = PROCESSED_DIR / "hq100_road_exposure.csv"
+LANDSLIDE_OUTPUT_FILE = PROCESSED_DIR / "landslide_road_exposure.csv"
 
 CRS = "EPSG:25832"  # Projected metres, suitable for Trier
 WFS_URL = "https://geodienste-wasser.rlp-umwelt.de/geoserver/HWGKV/wfs"
@@ -104,30 +108,61 @@ def load_flood():
         raise ValueError("Flood dataset has invalid geometries")
     return flood.to_crs(CRS)
 
+def load_landslide():
+    if not LANDSLIDE_FILE.exists():
+        raise FileNotFoundError(f"Stage 1 landslide input missing: {LANDSLIDE_FILE}")
+    landslide = gpd.read_file(LANDSLIDE_FILE)
+    if landslide.empty or landslide.crs is None:
+        raise ValueError("Landslide dataset is empty or missing CRS")
+    if landslide.geometry.isna().any() or landslide.geometry.is_empty.any():
+        raise ValueError("Landslide dataset has missing or empty geometries")
+    landslide = landslide.to_crs(CRS)
+    if not landslide.geometry.is_valid.all():
+        landslide["geometry"] = landslide.geometry.buffer(0)
+    return landslide
 
-def analyze(roads, flood):
-    # Level 1: a line intersects a polygon (includes boundary touches).
+
+def analyze_flood(roads, flood):
     flood_union = flood.geometry.union_all()
     affected = roads.loc[roads.geometry.intersects(flood_union)].copy()
 
-    # Level 2: OSM bridge tags identify special cases, NOT proven passability.
     bridge = affected["bridge"].fillna("").astype(str).str.strip().str.lower()
     affected["bridge_tagged"] = ~bridge.isin(["", "no", "false", "0", "nan", "none"])
     affected["exposure"] = "hq100_intersection"
 
-    # One canonical output replaces old individual Level 1 and Level 2 CSVs.
     cols = ["u", "v", "key", "exposure", "bridge", "bridge_tagged"]
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
-    affected[cols].to_csv(OUTPUT_FILE, index=False)
+    affected[cols].to_csv(FLOOD_OUTPUT_FILE, index=False)
+
     print("\n=== Stage 2: HQ100 flood exposure ===")
     print("Road edges:", len(roads))
     print("Flood features:", len(flood))
     print("Intersecting edges (Level 1):", len(affected))
     print("Bridge-tagged among intersecting (Level 2):", int(affected["bridge_tagged"].sum()))
     print("Other intersecting edges:", int((~affected["bridge_tagged"]).sum()))
-    print("Output:", OUTPUT_FILE)
-    print("Note: intersections are potential exposure, not confirmed closures.")
+    print("Output:", FLOOD_OUTPUT_FILE)
 
+
+def analyze_landslide(roads, landslide):
+    landslide_union = landslide.geometry.union_all()
+    affected = roads.loc[roads.geometry.intersects(landslide_union)].copy()
+
+    bridge = affected["bridge"].fillna("").astype(str).str.strip().str.lower()
+    affected["bridge_tagged"] = ~bridge.isin(["", "no", "false", "0", "nan", "none"])
+    affected["exposure"] = "landslide_intersection"
+
+    cols = ["u", "v", "key", "exposure", "bridge", "bridge_tagged"]
+    PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
+    affected[cols].to_csv(LANDSLIDE_OUTPUT_FILE, index=False)
+
+    print("\n=== Stage 2: Landslide exposure ===")
+    print("Road edges:", len(roads))
+    print("Landslide features:", len(landslide))
+    print("Intersecting edges:", len(affected))
+    print("Bridge-tagged among intersecting:", int(affected["bridge_tagged"].sum()))
+    print("Other intersecting edges:", int((~affected["bridge_tagged"]).sum()))
+    print("Output:", LANDSLIDE_OUTPUT_FILE)
+    print("Note: intersections are potential exposure, not confirmed closures.")
 
 def main():
     parser = argparse.ArgumentParser(description="HQ100 flood exposure for Trier roads")
@@ -141,7 +176,8 @@ def main():
         download_hq100(roads)
     else:
         print(f"Reusing cached official HQ100 data: {FLOOD_FILE}")
-    analyze(roads, load_flood())
+    analyze_flood(roads, load_flood())
+    analyze_landslide(roads, load_landslide())
 
 
 if __name__ == "__main__":

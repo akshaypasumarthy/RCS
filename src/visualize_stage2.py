@@ -127,7 +127,90 @@ def plot_stage2_hq100():
     print(f"HQ100-intersecting edges: {len(affected)}")
     print(f"  Not bridge-tagged: {len(other)}")
     print(f"  Bridge-tagged: {len(bridges)}")
+    
+def plot_landslide_exposure():
+    """Plot Trier landslide hazard zones and intersecting road edges."""
+    roads_file = RAW_DIR / "trier_edges.gpkg"
+    landslide_file = RAW_DIR / "hazard_landslide.geojson"
+    exposure_file = PROCESSED_DIR / "landslide_road_exposure.csv"
 
+    for path in (roads_file, landslide_file, exposure_file):
+        if not path.is_file():
+            print(f"Skipping landslide plot; missing {path}")
+            return
+
+    roads = gpd.read_file(roads_file)
+    landslide = gpd.read_file(landslide_file)
+    exposure = pd.read_csv(exposure_file)
+
+    if roads.empty or roads.crs is None:
+        raise ValueError("Road data is empty or missing a CRS")
+    if landslide.empty or landslide.crs is None:
+        raise ValueError("Landslide data is empty or missing a CRS")
+
+    required_keys = {"u", "v", "key"}
+    if not required_keys.issubset(roads.columns):
+        raise ValueError("Road network is missing u/v/key identifiers")
+    if not required_keys.issubset(exposure.columns):
+        raise ValueError("Landslide exposure CSV must contain u, v, key")
+
+    roads = roads.to_crs(CRS)
+    landslide = landslide.to_crs(CRS)
+    if not landslide.geometry.is_valid.all():
+        landslide["geometry"] = landslide.geometry.buffer(0)
+
+    affected = roads.merge(
+        exposure[["u", "v", "key"]].drop_duplicates(),
+        on=["u", "v", "key"],
+        how="inner",
+        validate="one_to_one",
+    )
+
+    xmin, ymin, xmax, ymax = roads.total_bounds
+    xmin -= MARGIN_M
+    ymin -= MARGIN_M
+    xmax += MARGIN_M
+    ymax += MARGIN_M
+    landslide_visible = gpd.clip(landslide, box(xmin, ymin, xmax, ymax))
+
+    fig, ax = plt.subplots(figsize=(12, 12))
+    roads.plot(ax=ax, color="#a4b0ba", linewidth=0.55, zorder=1)
+    if not landslide_visible.empty:
+        landslide_visible.plot(
+            ax=ax, color="#f4a261", edgecolor="#c85a17",
+            linewidth=0.8, alpha=0.65, zorder=2,
+        )
+    if not affected.empty:
+        affected.plot(ax=ax, color="#d62828", linewidth=2.4, zorder=3)
+
+    ax.set_xlim(xmin, xmax)
+    ax.set_ylim(ymin, ymax)
+    ax.set_aspect("equal")
+    ax.axis("off")
+    ax.set_title("Trier — Landslide Hazard & Road Exposure", fontsize=15, pad=15)
+    legend = [
+        Line2D([0], [0], color="#a4b0ba", lw=2, label="All OSM road edges"),
+        Patch(facecolor="#f4a261", edgecolor="#c85a17", alpha=0.65,
+              label="Landslide hazard zones"),
+        Line2D([0], [0], color="#d62828", lw=2.5,
+               label=f"Intersecting road edges ({len(affected)})"),
+    ]
+    ax.legend(handles=legend, loc="upper left", fontsize=9, framealpha=0.95)
+    fig.text(
+        0.5, 0.025,
+        "Geometric exposure only; represents potential slope-hazard overlap.",
+        ha="center", fontsize=9, color="#495761",
+    )
+
+    FIG_DIR.mkdir(parents=True, exist_ok=True)
+    output = FIG_DIR / "landslide_exposure.png"
+    fig.savefig(output, dpi=250, bbox_inches="tight", facecolor="white")
+    plt.close(fig)
+
+    print(f"Landslide map saved: {output}")
+    print(f"Total road edges: {len(roads)}")
+    print(f"Landslide-intersecting edges: {len(affected)}")
 
 if __name__ == "__main__":
     plot_stage2_hq100()
+    plot_landslide_exposure()

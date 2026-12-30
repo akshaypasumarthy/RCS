@@ -5,6 +5,7 @@
 - Extracted **6,338 road edges**, including road attributes such as speed limits, lanes and bridge tags.
 - Saved the network as GraphML and GeoPackage for subsequent processing.
 - Generated a visualization of Trier's road network.
+- for viewing of the data install geo package and the graphml extensions in the vs code.
 
 **Main script:** `src/01_fetch_data.py`
 

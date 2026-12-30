@@ -14489,7 +14489,7 @@
     <edge source="10602446" target="10602703" id="0">
       <data key="d9">[972288963, 6073348, 343376110]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Paulinstraße</data>
       <data key="d13">False</data>
@@ -14511,7 +14511,7 @@
     <edge source="10602539" target="2153297318" id="0">
       <data key="d9">[210831361, 504763890, 550497085, 550497086]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Paulinstraße</data>
       <data key="d13">False</data>
@@ -14642,7 +14642,7 @@
       <data key="d10">secondary</data>
       <data key="d11">3</data>
       <data key="d16">50</data>
-      <data key="d12">['Porta-Nigra-Platz', 'Nordallee']</data>
+      <data key="d12">['Nordallee', 'Porta-Nigra-Platz']</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
       <data key="d15">131.24086881891964</data>
@@ -14651,7 +14651,7 @@
     <edge source="10602703" target="10602446" id="0">
       <data key="d9">[972288963, 6073348, 343376110]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Paulinstraße</data>
       <data key="d13">False</data>
@@ -14693,11 +14693,11 @@
       <data key="d9">[622449249, 1041636612, 26412427, 153416368, 334529845]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Auf dem Petrisberg', 'Sickingenstraße']</data>
+      <data key="d12">['Sickingenstraße', 'Auf dem Petrisberg']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">973.1305740824207</data>
-      <data key="d19">['6', '5.9', '6.2']</data>
+      <data key="d19">['6.2', '6', '5.9']</data>
       <data key="d18">LINESTRING (6.6533021 49.748366, 6.6532917 49.7479312, 6.6532709 49.7475987, 6.6531915 49.7472711, 6.6531646 49.7471598, 6.6531579 49.746976, 6.6531822 49.7468672, 6.6532039 49.7468138, 6.6532386 49.7467622, 6.6532648 49.7467447, 6.6533067 49.7467158, 6.6533621 49.7466887, 6.6534206 49.7466649, 6.6534919 49.7466442, 6.6536068 49.7466341, 6.6536515 49.7466302, 6.6538246 49.7466311, 6.6540329 49.7466485, 6.6541682 49.7466739, 6.6542669 49.7467032, 6.6544779 49.7467805, 6.6546692 49.7468792, 6.6548323 49.7469745, 6.6551125 49.7471198, 6.6552408 49.7471799, 6.6554316 49.7472587, 6.6556737 49.7473314, 6.6558733 49.7473857, 6.6561064 49.7474324, 6.6563268 49.7474583, 6.6565257 49.7474753, 6.656799 49.7474849, 6.6572187 49.7474957, 6.6573971 49.7475036, 6.6578756 49.7475155, 6.6583231 49.7475433, 6.6586981 49.7475988, 6.6589651 49.7476627, 6.6590575 49.7476956, 6.6592478 49.7477633, 6.6594608 49.7478642, 6.6596512 49.7479755, 6.6599399 49.7481977, 6.6603674 49.7486184, 6.6607374 49.7490395, 6.6607604 49.7490845, 6.6607643 49.7491078, 6.6607682 49.7491312, 6.6607646 49.7491758, 6.6607545 49.7492029, 6.6607395 49.7492278, 6.6606976 49.7492804, 6.6606498 49.7493301, 6.6604988 49.7494472, 6.6603608 49.7495431, 6.6601425 49.7496913, 6.6600891 49.749731, 6.6600425 49.7497715, 6.6600286 49.7497901, 6.6600227 49.749803, 6.6600169 49.749822, 6.6600113 49.7498528, 6.6600111 49.7498665, 6.6600144 49.7498808, 6.6600193 49.7498947, 6.6600262 49.7499102, 6.6600412 49.7499297, 6.6600608 49.7499486, 6.6600857 49.7499681, 6.6601434 49.750007, 6.6603084 49.7501084)</data>
     </edge>
     <edge source="20833724" target="20965077" id="0">
@@ -14735,9 +14735,9 @@
       <data key="d9">[622449249, 1041636612, 26412427, 153416368, 334529845]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Auf dem Petrisberg', 'Sickingenstraße']</data>
+      <data key="d12">['Sickingenstraße', 'Auf dem Petrisberg']</data>
       <data key="d13">False</data>
-      <data key="d19">['6', '5.9', '6.2']</data>
+      <data key="d19">['6.2', '6', '5.9']</data>
       <data key="d14">True</data>
       <data key="d15">973.1305740824205</data>
       <data key="d18">LINESTRING (6.6603084 49.7501084, 6.6601434 49.750007, 6.6600857 49.7499681, 6.6600608 49.7499486, 6.6600412 49.7499297, 6.6600262 49.7499102, 6.6600193 49.7498947, 6.6600144 49.7498808, 6.6600111 49.7498665, 6.6600113 49.7498528, 6.6600169 49.749822, 6.6600227 49.749803, 6.6600286 49.7497901, 6.6600425 49.7497715, 6.6600891 49.749731, 6.6601425 49.7496913, 6.6603608 49.7495431, 6.6604988 49.7494472, 6.6606498 49.7493301, 6.6606976 49.7492804, 6.6607395 49.7492278, 6.6607545 49.7492029, 6.6607646 49.7491758, 6.6607682 49.7491312, 6.6607643 49.7491078, 6.6607604 49.7490845, 6.6607374 49.7490395, 6.6603674 49.7486184, 6.6599399 49.7481977, 6.6596512 49.7479755, 6.6594608 49.7478642, 6.6592478 49.7477633, 6.6590575 49.7476956, 6.6589651 49.7476627, 6.6586981 49.7475988, 6.6583231 49.7475433, 6.6578756 49.7475155, 6.6573971 49.7475036, 6.6572187 49.7474957, 6.656799 49.7474849, 6.6565257 49.7474753, 6.6563268 49.7474583, 6.6561064 49.7474324, 6.6558733 49.7473857, 6.6556737 49.7473314, 6.6554316 49.7472587, 6.6552408 49.7471799, 6.6551125 49.7471198, 6.6548323 49.7469745, 6.6546692 49.7468792, 6.6544779 49.7467805, 6.6542669 49.7467032, 6.6541682 49.7466739, 6.6540329 49.7466485, 6.6538246 49.7466311, 6.6536515 49.7466302, 6.6536068 49.7466341, 6.6534919 49.7466442, 6.6534206 49.7466649, 6.6533621 49.7466887, 6.6533067 49.7467158, 6.6532648 49.7467447, 6.6532386 49.7467622, 6.6532039 49.7468138, 6.6531822 49.7468672, 6.6531579 49.746976, 6.6531646 49.7471598, 6.6531915 49.7472711, 6.6532709 49.7475987, 6.6532917 49.7479312, 6.6533021 49.748366)</data>
@@ -15067,7 +15067,7 @@
     <edge source="20833883" target="5014424859" id="0">
       <data key="d9">[512869161, 512869162, 22957500, 512869164]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d13">False</data>
       <data key="d17">L 144</data>
@@ -15102,7 +15102,7 @@
     <edge source="20833888" target="9588488833" id="0">
       <data key="d9">[146782328, 48289916, 6073583]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d17">L 144</data>
@@ -15235,7 +15235,7 @@
     <edge source="20833928" target="731226365" id="0">
       <data key="d9">[5583919, 339550968, 313972820, 313972823, 313972824, 339550971]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zurmaiener Straße</data>
       <data key="d13">True</data>
@@ -15269,7 +15269,7 @@
     <edge source="20833954" target="979486510" id="0">
       <data key="d9">[33275446, 1574339885, 1041512478]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Robert-Schuman-Allee</data>
       <data key="d13">False</data>
@@ -15344,7 +15344,7 @@
     <edge source="20834066" target="2824236812" id="0">
       <data key="d9">[356468080, 13883009, 793427598]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Pacelliufer</data>
       <data key="d13">True</data>
@@ -15387,7 +15387,7 @@
     <edge source="20834070" target="9265904903" id="0">
       <data key="d9">[1004246096, 8069945, 8069947, 308038758]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Römerbrücke</data>
       <data key="d13">False</data>
@@ -15446,7 +15446,7 @@
     <edge source="20834108" target="7889437808" id="0">
       <data key="d9">[335575298, 10134703]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Katharinenufer</data>
       <data key="d13">True</data>
@@ -15521,7 +15521,7 @@
     <edge source="20834540" target="8401565337" id="0">
       <data key="d9">[904660067, 904660075, 904660076, 904660081, 904660083]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Spitzmühle</data>
       <data key="d13">False</data>
@@ -15584,7 +15584,7 @@
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
-      <data key="d17">['B 51', 'B 49']</data>
+      <data key="d17">['B 49', 'B 51']</data>
       <data key="d14">False</data>
       <data key="d15">57.0608637544116</data>
       <data key="d18">LINESTRING (6.6190253 49.7410641, 6.6188043 49.7408965, 6.6187649 49.7408667, 6.6185981 49.7407457, 6.6185098 49.7406739)</data>
@@ -15613,8 +15613,8 @@
     <edge source="20834594" target="1604083989" id="0">
       <data key="d9">[343201280, 343201290]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
       <data key="d17">B 49</data>
@@ -15646,7 +15646,7 @@
     <edge source="20834598" target="282301836" id="0">
       <data key="d9">[48963484, 739662239]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zewener Straße</data>
       <data key="d13">False</data>
@@ -15681,7 +15681,7 @@
     <edge source="20835220" target="5289721787" id="0">
       <data key="d9">[1369394808, 1467699070, 10565647]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Riesling-Weinstraße</data>
       <data key="d13">False</data>
@@ -16177,7 +16177,7 @@
       <data key="d9">[25890708, 40089413, 555187198]</data>
       <data key="d10">secondary</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Hunsrückstraße</data>
       <data key="d17">L 143</data>
       <data key="d13">False</data>
@@ -16200,7 +16200,7 @@
     <edge source="20909458" target="4580718642" id="0">
       <data key="d9">[462709121, 25858245, 25858246]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Riesling-Weinstraße</data>
       <data key="d13">False</data>
@@ -16212,7 +16212,7 @@
     <edge source="20909458" target="12423160577" id="0">
       <data key="d9">[549173936, 145705993, 25858245, 1369394807]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Riesling-Weinstraße</data>
       <data key="d13">False</data>
@@ -16237,7 +16237,7 @@
       <data key="d10">living_street</data>
       <data key="d12">Retzgrubenweg</data>
       <data key="d13">False</data>
-      <data key="d19">['4', '3.5', '3.6']</data>
+      <data key="d19">['4', '3.6', '3.5']</data>
       <data key="d14">True</data>
       <data key="d15">93.19502612834155</data>
       <data key="d20">yes</data>
@@ -16269,7 +16269,7 @@
     <edge source="20909476" target="3324085541" id="0">
       <data key="d9">[32211116, 364290671]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Metternichstraße</data>
       <data key="d13">False</data>
@@ -16435,7 +16435,7 @@
     <edge source="20909531" target="318305759" id="0">
       <data key="d9">[5583923, 175278406, 175278407]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ostallee</data>
       <data key="d13">True</data>
@@ -16508,7 +16508,7 @@
     <edge source="20909541" target="91417731" id="0">
       <data key="d9">[315153898, 315153899, 315153902]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ostallee</data>
       <data key="d13">True</data>
@@ -16848,7 +16848,7 @@
     <edge source="20909583" target="206169040" id="0">
       <data key="d9">[44143140, 315149397]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Südallee</data>
       <data key="d13">True</data>
@@ -16860,7 +16860,7 @@
     <edge source="20909583" target="202087585" id="0">
       <data key="d9">[845599473, 6073379, 845599471]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Saarstraße</data>
       <data key="d13">False</data>
@@ -16959,7 +16959,7 @@
     <edge source="20909587" target="206265755" id="0">
       <data key="d9">[793427594, 161279663]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kaiserstraße</data>
       <data key="d13">True</data>
@@ -17053,8 +17053,8 @@
     <edge source="20909603" target="41457293" id="0">
       <data key="d9">[8016999, 364963190, 13881127]</data>
       <data key="d10">residential</data>
-      <data key="d16">['50', '20']</data>
-      <data key="d12">['Karl-Marx-Straße', 'Brückenstraße']</data>
+      <data key="d16">['20', '50']</data>
+      <data key="d12">['Brückenstraße', 'Karl-Marx-Straße']</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
       <data key="d15">354.35398610016045</data>
@@ -17111,7 +17111,7 @@
     </edge>
     <edge source="20909605" target="20909616" id="0">
       <data key="d9">[6073638, 136843191]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Antoniusstraße</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
@@ -17466,7 +17466,7 @@
       <data key="d10">living_street</data>
       <data key="d12">Retzgrubenweg</data>
       <data key="d13">False</data>
-      <data key="d19">['4', '3.5', '3.6']</data>
+      <data key="d19">['4', '3.6', '3.5']</data>
       <data key="d14">False</data>
       <data key="d15">93.19502612834155</data>
       <data key="d20">yes</data>
@@ -17503,7 +17503,7 @@
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">505.23600643409543</data>
-      <data key="d19">['4.8', '4.9', '4.5']</data>
+      <data key="d19">['4.9', '4.8', '4.5']</data>
       <data key="d18">LINESTRING (6.6599164 49.742988, 6.6599389 49.7429699, 6.6599547 49.7429572, 6.66003 49.742935, 6.660085 49.7429263, 6.6601488 49.7429222, 6.6603257 49.7429151, 6.6605386 49.7429139, 6.660746 49.7429172, 6.6608981 49.7429152, 6.6609561 49.7429135, 6.6610136 49.7429071, 6.6611267 49.7428881, 6.6615499 49.7428291, 6.6620292 49.742769, 6.6621231 49.742758, 6.6622511 49.7427403, 6.6624436 49.7427128, 6.6628169 49.7426644, 6.6628582 49.742659, 6.662983 49.7426428, 6.6630689 49.7426249, 6.6631359 49.7426029, 6.6632593 49.7425486, 6.6633178 49.7425233, 6.6633581 49.7425058, 6.6634309 49.7424743, 6.6636835 49.7423626, 6.6640489 49.7422014, 6.6641109 49.7421896, 6.6643317 49.7421263, 6.6645575 49.7420673, 6.6646289 49.7420503, 6.6646801 49.7420415, 6.6647194 49.742036, 6.6648834 49.742027, 6.6648999 49.742026, 6.6650527 49.7420163, 6.6651319 49.7420063, 6.6652517 49.7419913, 6.6653306 49.7419799, 6.6654535 49.7419622, 6.6656389 49.7419382, 6.6657711 49.7419211, 6.6658118 49.7419158, 6.6659018 49.7419091, 6.6660269 49.7419009, 6.6660652 49.7418984, 6.6663578 49.7418899, 6.6663837 49.7418892, 6.6665086 49.7418838, 6.6665557 49.7418792, 6.6665887 49.7418978)</data>
     </edge>
     <edge source="20909778" target="282041342" id="0">
@@ -18013,7 +18013,7 @@
     <edge source="20965086" target="3124365168" id="0">
       <data key="d9">[547441308, 307331662]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d12">Irscher Straße</data>
       <data key="d17">K 10</data>
       <data key="d13">False</data>
@@ -18081,7 +18081,7 @@
     <edge source="31941773" target="246805581" id="0">
       <data key="d9">[104515256, 532863175]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Bitburger Straße</data>
       <data key="d13">False</data>
@@ -18259,7 +18259,7 @@
     <edge source="41103263" target="4948833922" id="0">
       <data key="d9">[5556979, 740847503]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Schönbornstraße</data>
       <data key="d13">False</data>
@@ -18333,7 +18333,7 @@
     <edge source="50126212" target="33748801" id="0">
       <data key="d9">[793427602, 356468085, 31138394]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Pacelliufer</data>
       <data key="d13">True</data>
@@ -18362,7 +18362,7 @@
       <data key="d14">True</data>
       <data key="d15">445.41929166974563</data>
       <data key="d23">yes</data>
-      <data key="d19">['2.7', '6']</data>
+      <data key="d19">['6', '2.7']</data>
       <data key="d18">LINESTRING (6.6829269 49.7795254, 6.6828787 49.7796221, 6.6827942 49.7800146, 6.6827337 49.7802023, 6.6826389 49.7803622, 6.6825283 49.7805376, 6.6823735 49.7807917, 6.6822414 49.7810154, 6.6820634 49.7813002, 6.6819718 49.7814449, 6.6818536 49.7815781, 6.6817957 49.7815994, 6.681768 49.7816071, 6.6816552 49.7816389, 6.6811651 49.7817292, 6.6803571 49.781935, 6.6799321 49.7820942, 6.679697 49.7822506, 6.6794768 49.7824121, 6.6794343 49.7824463)</data>
     </edge>
     <edge source="59847800" target="266464239" id="0">
@@ -18484,7 +18484,7 @@
     <edge source="59849353" target="5916719104" id="0">
       <data key="d9">[662137441, 662137442, 662137446, 662137427, 662137439]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '4', '2', '5']</data>
+      <data key="d11">['4', '2', '3', '5']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -18495,7 +18495,7 @@
     <edge source="59849353" target="152668306" id="0">
       <data key="d9">[662137440, 662137439]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -18602,7 +18602,7 @@
     <edge source="60361731" target="3361287675" id="0">
       <data key="d9">[13882981, 356468078]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Pacelliufer</data>
       <data key="d13">True</data>
@@ -18625,7 +18625,7 @@
     <edge source="60361808" target="1725310412" id="0">
       <data key="d9">[492797017, 356468082, 318082827, 356468083]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">St.-Barbara-Ufer</data>
       <data key="d13">True</data>
@@ -18722,7 +18722,7 @@
     <edge source="60366658" target="2329771574" id="0">
       <data key="d9">[22923754, 328707078, 980149599]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Martinsufer</data>
       <data key="d13">True</data>
@@ -18779,7 +18779,7 @@
       <data key="d9">[8069283, 1584016682, 8017011, 10503795, 550539484, 550539485, 550539486]</data>
       <data key="d10">['primary', 'motorway']</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '100', 'none']</data>
+      <data key="d16">['100', '50', 'none']</data>
       <data key="d13">True</data>
       <data key="d17">['B 49', 'A 602']</data>
       <data key="d14">False</data>
@@ -19071,7 +19071,7 @@
       <data key="d9">[8604285, 184023742, 451189919]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Riverisstraße', 'Am Grüneberg']</data>
+      <data key="d12">['Am Grüneberg', 'Riverisstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">1717.9576845380955</data>
@@ -19091,7 +19091,7 @@
     </edge>
     <edge source="78265692" target="266464259" id="0">
       <data key="d9">[10511925, 330889661]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Zurmaiener Straße</data>
@@ -19148,7 +19148,7 @@
     <edge source="79866945" target="79866946" id="0">
       <data key="d9">[383652985, 147195342]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
@@ -19273,7 +19273,7 @@
     <edge source="83318662" target="344105848" id="0">
       <data key="d9">[361575218, 384338242, 984939197, 142241943]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Theodor-Heuss-Allee</data>
       <data key="d13">True</data>
@@ -19306,9 +19306,9 @@
       <data key="d9">[1032571584, 1032571585, 58838517, 813921174, 8058457]</data>
       <data key="d10">unclassified</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Metternichstraße', 'Ohmstraße']</data>
+      <data key="d12">['Ohmstraße', 'Metternichstraße']</data>
       <data key="d13">False</data>
-      <data key="d19">['9', '8.5']</data>
+      <data key="d19">['8.5', '9']</data>
       <data key="d14">True</data>
       <data key="d15">930.6003014809154</data>
       <data key="d11">2</data>
@@ -19482,7 +19482,7 @@
     <edge source="89989804" target="1622444428" id="0">
       <data key="d9">[548550498, 548183524]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ascoli Piceno Straße</data>
       <data key="d13">True</data>
@@ -19715,7 +19715,7 @@
       <data key="d9">[173567262, 135968162, 1193126012, 643361081, 643361082, 643361084, 643361085, 173469510, 173469511, 964952139, 439447257, 439447259, 172159585, 1584537964, 550523633, 550523634, 550524412, 550524413, 550524414]</data>
       <data key="d10">motorway</data>
       <data key="d11">2</data>
-      <data key="d16">['80', '60', 'none']</data>
+      <data key="d16">['60', '80', 'none']</data>
       <data key="d13">True</data>
       <data key="d17">['A 64a', 'A 64']</data>
       <data key="d14">False</data>
@@ -19859,7 +19859,7 @@
     <edge source="130518145" target="3325970189" id="0">
       <data key="d9">[814112810, 348744845, 315150350]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kaiserstraße</data>
       <data key="d13">True</data>
@@ -19988,7 +19988,7 @@
       <data key="d10">residential</data>
       <data key="d12">Soterstraße</data>
       <data key="d13">False</data>
-      <data key="d19">['3', '4.7']</data>
+      <data key="d19">['4.7', '3']</data>
       <data key="d14">False</data>
       <data key="d15">403.0762316776778</data>
       <data key="d16">30</data>
@@ -20008,7 +20008,7 @@
       <data key="d9">[29156784, 23026563]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Steilstraße', 'Zum Schloßpark']</data>
+      <data key="d12">['Zum Schloßpark', 'Steilstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">225.07580955488524</data>
@@ -20079,7 +20079,7 @@
     <edge source="152668306" target="1124906767" id="0">
       <data key="d9">[1238134593, 662137438]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -20090,7 +20090,7 @@
     <edge source="152668306" target="59849353" id="0">
       <data key="d9">[662137440, 662137439]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -20161,7 +20161,7 @@
       <data key="d9">[542358611, 17067731, 1442970239, 22898586]</data>
       <data key="d10">residential</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Pluwiger Straße', 'Frankenstraße']</data>
+      <data key="d12">['Frankenstraße', 'Pluwiger Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">450.2100245775919</data>
@@ -20183,7 +20183,7 @@
     <edge source="177234516" target="247769708" id="0">
       <data key="d9">[688428724, 688428725]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d13">False</data>
@@ -20215,7 +20215,7 @@
       <data key="d9">[22898586, 542358611, 17067731, 1442970239]</data>
       <data key="d10">residential</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Pluwiger Straße', 'Frankenstraße']</data>
+      <data key="d12">['Frankenstraße', 'Pluwiger Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">450.2100245775918</data>
@@ -20290,7 +20290,7 @@
     <edge source="194365030" target="258585932" id="0">
       <data key="d9">[1106419536, 44503042, 1106419538]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Straßburger Allee</data>
       <data key="d13">False</data>
@@ -20346,7 +20346,7 @@
       <data key="d10">tertiary</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Auf der Weismark', 'Aulstraße', 'Aulbrücke']</data>
+      <data key="d12">['Auf der Weismark', 'Aulbrücke', 'Aulstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">239.34919174760628</data>
@@ -20456,7 +20456,7 @@
     <edge source="201402022" target="9400956266" id="0">
       <data key="d9">[723582528, 31364346, 468406355]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ruwerer Straße</data>
       <data key="d17">L 145</data>
@@ -20512,7 +20512,7 @@
       <data key="d9">[19564626, 19564628]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Löwenbrückener Straße', 'Leostraße']</data>
+      <data key="d12">['Leostraße', 'Löwenbrückener Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">347.5989135854199</data>
@@ -20731,7 +20731,7 @@
     <edge source="202087585" target="20909583" id="0">
       <data key="d9">[845599473, 6073379, 845599471]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Saarstraße</data>
       <data key="d13">False</data>
@@ -20999,7 +20999,7 @@
       <data key="d10">unclassified</data>
       <data key="d12">Markusberg</data>
       <data key="d13">False</data>
-      <data key="d19">['4', '3.4', '7']</data>
+      <data key="d19">['4', '7', '3.4']</data>
       <data key="d14">False</data>
       <data key="d15">205.43026766843664</data>
       <data key="d18">LINESTRING (6.6088171 49.7536454, 6.608661 49.7536605, 6.6084288 49.753649, 6.6080716 49.753552, 6.6079179 49.7534922, 6.6066117 49.7530618, 6.6064163 49.7530405, 6.6061872 49.7530809)</data>
@@ -21164,7 +21164,7 @@
     <edge source="203198565" target="203198585" id="0">
       <data key="d9">[333295889, 19564615]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d12">Hohenzollernstraße</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -21217,7 +21217,7 @@
     <edge source="203198585" target="203198565" id="0">
       <data key="d9">[333295889, 19564615]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d12">Hohenzollernstraße</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -21524,7 +21524,7 @@
     <edge source="206122804" target="3500881586" id="0">
       <data key="d9">[343204828, 343204836, 343204831]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Diedenhofener Straße</data>
       <data key="d13">False</data>
@@ -21776,9 +21776,9 @@
     </edge>
     <edge source="207507512" target="285605746" id="0">
       <data key="d9">[26095013, 1032602643, 1032602644, 1032602647, 24908342, 1032602646, 329152665]</data>
-      <data key="d10">['residential', 'unclassified']</data>
-      <data key="d16">['50', '30', '10']</data>
-      <data key="d12">['Vor Plein', 'Gutenbergstraße', 'Promilleweg']</data>
+      <data key="d10">['unclassified', 'residential']</data>
+      <data key="d16">['10', '50', '30']</data>
+      <data key="d12">['Vor Plein', 'Promilleweg', 'Gutenbergstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">1871.71058949726</data>
@@ -21884,7 +21884,7 @@
     <edge source="207507583" target="6923618609" id="0">
       <data key="d9">[739453984, 106278702]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Eisenbahnstraße</data>
       <data key="d13">False</data>
@@ -22102,7 +22102,7 @@
     <edge source="208540648" target="20834591" id="0">
       <data key="d9">[329153681, 329153683, 142883029]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -22114,7 +22114,7 @@
     <edge source="208540648" target="6923580975" id="0">
       <data key="d9">[739453978, 179237725]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Teichweg</data>
       <data key="d13">False</data>
@@ -22157,7 +22157,7 @@
     <edge source="208542504" target="59848094" id="0">
       <data key="d9">[329160052, 6073477]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -22361,7 +22361,7 @@
     <edge source="221597042" target="253166634" id="0">
       <data key="d9">[23087872, 739734793, 1395528375]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Eurener Straße</data>
       <data key="d13">False</data>
@@ -22705,7 +22705,7 @@
     <edge source="240736753" target="1452826298" id="0">
       <data key="d9">[22392434, 451566293]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Ludwig-Steinbach-Straße', 'Ottostraße']</data>
+      <data key="d12">['Ottostraße', 'Ludwig-Steinbach-Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">374.4976493284773</data>
@@ -23521,7 +23521,7 @@
     </edge>
     <edge source="246827876" target="4398612754" id="0">
       <data key="d9">[810771872, 763227628]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">Benediktinerstraße</data>
       <data key="d13">False</data>
@@ -23895,7 +23895,7 @@
       <data key="d9">[49606090, 152359563]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Paulusplatz', 'Oerenstraße']</data>
+      <data key="d12">['Oerenstraße', 'Paulusplatz']</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
       <data key="d15">286.1239256809226</data>
@@ -23965,7 +23965,7 @@
     <edge source="247373153" target="3889178192" id="0">
       <data key="d9">[475466540, 386966159, 386966164, 459124021, 459124023, 459125720, 459124025]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2', '5']</data>
+      <data key="d11">['4', '2', '3', '5']</data>
       <data key="d16">50</data>
       <data key="d12">Nordallee</data>
       <data key="d13">False</data>
@@ -24313,7 +24313,7 @@
     <edge source="247384491" target="292256497" id="0">
       <data key="d9">[741631080, 1123677979, 366693212]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kölner Straße</data>
       <data key="d13">False</data>
@@ -24325,8 +24325,8 @@
     <edge source="247385606" target="7529632906" id="0">
       <data key="d9">[131543339, 741640085, 741640086, 741640087, 741640088, 355040574]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['30', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '30']</data>
       <data key="d12">Bonner Straße</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
@@ -24384,7 +24384,7 @@
     <edge source="247769708" target="177234516" id="0">
       <data key="d9">[688428724, 688428725]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d13">False</data>
@@ -24506,7 +24506,7 @@
       <data key="d10">residential</data>
       <data key="d16">30</data>
       <data key="d12">Soterstraße</data>
-      <data key="d19">['3', '4.7']</data>
+      <data key="d19">['4.7', '3']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">403.0762316776778</data>
@@ -24607,7 +24607,7 @@
       <data key="d10">residential</data>
       <data key="d12">Kockelsberger Weg</data>
       <data key="d13">False</data>
-      <data key="d19">['2.6', '4.2']</data>
+      <data key="d19">['4.2', '2.6']</data>
       <data key="d14">False</data>
       <data key="d15">691.1566500238322</data>
       <data key="d11">1</data>
@@ -24721,7 +24721,7 @@
     <edge source="253166634" target="221597042" id="0">
       <data key="d9">[23087872, 739734793, 1395528375]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Eurener Straße</data>
       <data key="d17">K 1</data>
@@ -24785,7 +24785,7 @@
     <edge source="253167386" target="639010941" id="0">
       <data key="d9">[23382008, 23382010]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Blücherstraße', 'Am Irminenwingert']</data>
+      <data key="d12">['Am Irminenwingert', 'Blücherstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">146.9642307296985</data>
@@ -24819,7 +24819,7 @@
     </edge>
     <edge source="253167389" target="462591372" id="0">
       <data key="d9">[813943141, 38926590]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d12">Am Irrbach</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -25071,7 +25071,7 @@
     <edge source="253180510" target="253180493" id="0">
       <data key="d9">[23383264, 1283392217]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Töpferstraße', 'Euchariusstraße']</data>
+      <data key="d12">['Euchariusstraße', 'Töpferstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">341.33841519707596</data>
@@ -25080,7 +25080,7 @@
     </edge>
     <edge source="253180510" target="253180512" id="0">
       <data key="d9">[23383265, 898539588]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Albanastraße</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -25098,7 +25098,7 @@
     </edge>
     <edge source="253180512" target="253180510" id="0">
       <data key="d9">[23383265, 898539588]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Albanastraße</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -25343,7 +25343,7 @@
       <data key="d9">[853376515, 1283638766, 26520399, 26520381, 421429822]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Kurfürstenstraße', 'Maximineracht']</data>
+      <data key="d12">['Maximineracht', 'Kurfürstenstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">478.61837825967456</data>
@@ -25373,7 +25373,7 @@
       <data key="d9">[853376515, 1283638766, 26520399, 26520381, 421429822]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Kurfürstenstraße', 'Maximineracht']</data>
+      <data key="d12">['Maximineracht', 'Kurfürstenstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">478.61837825967456</data>
@@ -25405,7 +25405,7 @@
     <edge source="258046234" target="1404924146" id="0">
       <data key="d9">[740806122, 740806123, 279816671]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Güterstraße</data>
       <data key="d13">False</data>
@@ -25710,7 +25710,7 @@
     <edge source="258160388" target="315003635" id="0">
       <data key="d9">[61113802, 542479146]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Parkstraße</data>
       <data key="d13">False</data>
@@ -25939,12 +25939,12 @@
       <data key="d19">5</data>
       <data key="d14">False</data>
       <data key="d15">355.29514757836</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d18">LINESTRING (6.656979 49.7685984, 6.6561279 49.7693677, 6.655899 49.7695746, 6.6552774 49.7701365, 6.6552636 49.7701489, 6.655219 49.7701919, 6.6549547 49.7704281, 6.6548745 49.7704981, 6.6546832 49.7706674, 6.6545091 49.7708296, 6.6544881 49.7708486, 6.6544141 49.7709153, 6.654333 49.7709884, 6.6542561 49.7710875, 6.6542213 49.7711321, 6.6541992 49.7711605, 6.6541803 49.7712238)</data>
     </edge>
     <edge source="258171478" target="258172056" id="0">
       <data key="d9">[23820640, 1124775878, 1124824207]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Am Sender</data>
       <data key="d19">['5.6', '5.5']</data>
       <data key="d13">False</data>
@@ -25964,7 +25964,7 @@
     </edge>
     <edge source="258172056" target="258171478" id="0">
       <data key="d9">[23820640, 1124775878, 1124824207]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Am Sender</data>
       <data key="d19">['5.6', '5.5']</data>
       <data key="d13">False</data>
@@ -26057,7 +26057,7 @@
     <edge source="258172059" target="258175155" id="0">
       <data key="d9">[23820640, 23820764]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Am Sender', 'Röschen-Görgen-Straße']</data>
+      <data key="d12">['Röschen-Görgen-Straße', 'Am Sender']</data>
       <data key="d19">['5.6', '5.2']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -26114,7 +26114,7 @@
     <edge source="258174510" target="258173503" id="0">
       <data key="d9">[23820664, 23820764]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Röschen-Görgen-Straße', 'Johannes-Zenz-Straße']</data>
+      <data key="d12">['Johannes-Zenz-Straße', 'Röschen-Görgen-Straße']</data>
       <data key="d19">5.2</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -26169,8 +26169,8 @@
     <edge source="258175155" target="258172059" id="0">
       <data key="d9">[23820640, 23820764]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Am Sender', 'Röschen-Görgen-Straße']</data>
-      <data key="d19">['5.2', '5.6']</data>
+      <data key="d12">['Röschen-Görgen-Straße', 'Am Sender']</data>
+      <data key="d19">['5.6', '5.2']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">54.071320082015546</data>
@@ -26376,7 +26376,7 @@
       <data key="d9">[1186747750, 23822071]</data>
       <data key="d10">living_street</data>
       <data key="d12">Am Beutelweg</data>
-      <data key="d19">['5.9', '3.8']</data>
+      <data key="d19">['3.8', '5.9']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">58.16935775696132</data>
@@ -26397,7 +26397,7 @@
       <data key="d10">living_street</data>
       <data key="d12">Am Beutelweg</data>
       <data key="d13">False</data>
-      <data key="d19">['5.9', '3.8']</data>
+      <data key="d19">['3.8', '5.9']</data>
       <data key="d14">True</data>
       <data key="d15">58.16935775696131</data>
       <data key="d18">LINESTRING (6.660904 49.7660933, 6.6609524 49.7660889, 6.6610105 49.7660785, 6.6610459 49.7660663, 6.6610606 49.7660554, 6.6610684 49.7660496, 6.6611866 49.7659559, 6.661265 49.765893, 6.66129 49.7658729, 6.661462 49.7657349)</data>
@@ -26429,7 +26429,7 @@
       <data key="d16">30</data>
       <data key="d12">Thyrsusstraße</data>
       <data key="d13">False</data>
-      <data key="d19">['5', '7.5']</data>
+      <data key="d19">['7.5', '5']</data>
       <data key="d14">True</data>
       <data key="d15">259.39992971795704</data>
       <data key="d18">LINESTRING (6.6606856 49.7669811, 6.6617086 49.7671945, 6.6619145 49.7672369, 6.6620581 49.7672674, 6.6622831 49.7673147, 6.6623346 49.7673375, 6.6623789 49.7673556, 6.6624633 49.7673835, 6.6625896 49.7674161, 6.6633953 49.7675475, 6.6634826 49.7675617, 6.6639607 49.7676442, 6.6640194 49.7676466, 6.6640618 49.7676429, 6.6641257 49.7676249)</data>
@@ -26908,7 +26908,7 @@
     <edge source="258585932" target="258585935" id="0">
       <data key="d9">[1106419537, 842383402]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Straßburger Allee</data>
       <data key="d13">False</data>
@@ -26919,7 +26919,7 @@
     <edge source="258585932" target="194365030" id="0">
       <data key="d9">[1106419536, 1106419538, 44503042]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Straßburger Allee</data>
       <data key="d13">False</data>
@@ -26930,7 +26930,7 @@
     <edge source="258585935" target="258585932" id="0">
       <data key="d9">[1106419537, 842383402]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Straßburger Allee</data>
       <data key="d13">False</data>
@@ -26963,7 +26963,7 @@
       <data key="d9">[39610823, 18816107, 972294421, 972294422, 29347097]</data>
       <data key="d10">tertiary</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Auf der Weismark', 'Aulstraße', 'Aulbrücke']</data>
+      <data key="d12">['Auf der Weismark', 'Aulbrücke', 'Aulstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">239.34919174760628</data>
@@ -27416,7 +27416,7 @@
     <edge source="258887995" target="258888013" id="0">
       <data key="d9">[23884652, 30769460, 253975628]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Seniastraße', 'Am Bach']</data>
+      <data key="d12">['Am Bach', 'Seniastraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">282.16509857840225</data>
@@ -27427,7 +27427,7 @@
       <data key="d9">[23884652, 30769460, 253975628]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Seniastraße', 'Am Bach']</data>
+      <data key="d12">['Am Bach', 'Seniastraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">282.1650985784022</data>
@@ -27653,7 +27653,7 @@
     </edge>
     <edge source="259020907" target="260402086" id="0">
       <data key="d9">[24012764, 24012765, 24012766]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">['Valentinianweg', 'Cusanusstraße']</data>
       <data key="d13">False</data>
@@ -27786,7 +27786,7 @@
       <data key="d9">[23897372, 197810374, 23897366]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Breslauer Straße', 'Sudetenstraße', 'Pommernstraße']</data>
+      <data key="d12">['Pommernstraße', 'Sudetenstraße', 'Breslauer Straße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">255.33208992981636</data>
@@ -27912,7 +27912,7 @@
       <data key="d9">[23897376, 23897371]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Lothringer Straße', 'Geschwister-Scholl-Straße']</data>
+      <data key="d12">['Geschwister-Scholl-Straße', 'Lothringer Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">390.47933393350434</data>
@@ -27922,7 +27922,7 @@
       <data key="d9">[23897376, 23897371]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Lothringer Straße', 'Geschwister-Scholl-Straße']</data>
+      <data key="d12">['Geschwister-Scholl-Straße', 'Lothringer Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">390.47933393350445</data>
@@ -27972,7 +27972,7 @@
       <data key="d9">[23897372, 197810374, 23897366]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Breslauer Straße', 'Sudetenstraße', 'Pommernstraße']</data>
+      <data key="d12">['Pommernstraße', 'Sudetenstraße', 'Breslauer Straße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">255.33208992981633</data>
@@ -28204,7 +28204,7 @@
       <data key="d9">[197924155, 24470589]</data>
       <data key="d10">residential</data>
       <data key="d16">20</data>
-      <data key="d12">['Trebetastraße', 'Mariahof']</data>
+      <data key="d12">['Mariahof', 'Trebetastraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">66.05993449901163</data>
@@ -28872,9 +28872,9 @@
     </edge>
     <edge source="259443312" target="3234185705" id="0">
       <data key="d9">[23936508, 81863863]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
-      <data key="d12">['Stauffenbergstraße', 'Athanasius-Straße']</data>
+      <data key="d12">['Athanasius-Straße', 'Stauffenbergstraße']</data>
       <data key="d19">5.5</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -29234,7 +29234,7 @@
       <data key="d9">[248634496, 248634820, 248634821, 248634822, 19532241]</data>
       <data key="d10">residential</data>
       <data key="d12">Auf der Jüngt</data>
-      <data key="d19">['5.2', '4.3', '4.5']</data>
+      <data key="d19">['4.3', '4.5', '5.2']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">711.8745717022792</data>
@@ -29298,7 +29298,7 @@
       <data key="d10">residential</data>
       <data key="d16">30</data>
       <data key="d12">Im Sabel</data>
-      <data key="d19">['5', '7.4']</data>
+      <data key="d19">['7.4', '5']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">324.9760979325136</data>
@@ -29323,7 +29323,7 @@
       <data key="d16">30</data>
       <data key="d12">Im Sabel</data>
       <data key="d13">False</data>
-      <data key="d19">['5', '7.4']</data>
+      <data key="d19">['7.4', '5']</data>
       <data key="d14">True</data>
       <data key="d15">324.97609793251354</data>
       <data key="d18">LINESTRING (6.629242 49.7638742, 6.6291963 49.7638828, 6.6291611 49.7638865, 6.6291299 49.7638878, 6.6291098 49.7638876, 6.6290893 49.7638854, 6.6290561 49.7638807, 6.6290256 49.763872, 6.6289904 49.7638589, 6.6287524 49.7637333, 6.6286189 49.763658, 6.6285702 49.7636222, 6.6283804 49.7634134, 6.6282673 49.7632989, 6.6279916 49.76309, 6.6279788 49.7630803, 6.6275325 49.7628095, 6.6261786 49.7619881, 6.6260431 49.7618903)</data>
@@ -29383,14 +29383,14 @@
     </edge>
     <edge source="259813333" target="1707319583" id="0">
       <data key="d9">[23965675, 6073518, 1457033684, 26412437, 26412438, 1156445400]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d11">1</data>
       <data key="d16">30</data>
       <data key="d12">Brettenbach</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">629.5463016470359</data>
-      <data key="d19">['4', '5.2', '5', '4.6']</data>
+      <data key="d19">['4', '4.6', '5', '5.2']</data>
       <data key="d18">LINESTRING (6.6662985 49.7448869, 6.6667796 49.7457359, 6.6668554 49.7457662, 6.6682653 49.7466062, 6.6685329 49.7467698, 6.6686091 49.7467774, 6.6686754 49.7467637, 6.6686876 49.7467351, 6.6686836 49.7467016, 6.668654 49.7466535, 6.6685921 49.7465661, 6.668362 49.7462409, 6.6683127 49.746138, 6.6682837 49.7460774, 6.6681965 49.7458486, 6.6681604 49.7456887, 6.668044 49.7451734, 6.6679895 49.7449656, 6.6679741 49.7449011, 6.6679678 49.7448359, 6.6679651 49.7447687, 6.6679654 49.7446977, 6.6679718 49.7446351, 6.667985 49.7445325, 6.6680025 49.7443966, 6.6679985 49.7443495, 6.6679902 49.7442515, 6.6679767 49.7442237, 6.6679454 49.7441743, 6.6679005 49.7441033, 6.6678043 49.7439782, 6.6676447 49.7437569)</data>
     </edge>
     <edge source="260401732" target="259020861" id="0">
@@ -29511,7 +29511,7 @@
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">67.69172951274481</data>
-      <data key="d19">['6', '7.4']</data>
+      <data key="d19">['7.4', '6']</data>
       <data key="d18">LINESTRING (6.6366003 49.7259626, 6.6366988 49.7259394, 6.6367934 49.725917, 6.6371919 49.7258171, 6.6372885 49.7258051, 6.6373488 49.7258009, 6.63743 49.7258052, 6.6374951 49.7258184)</data>
     </edge>
     <edge source="260401784" target="260402150" id="0">
@@ -29875,7 +29875,7 @@
     </edge>
     <edge source="260402060" target="260402101" id="0">
       <data key="d9">[24012768, 24012779]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">Valeriusstraße</data>
       <data key="d13">False</data>
@@ -29986,7 +29986,7 @@
     </edge>
     <edge source="260402086" target="259020907" id="0">
       <data key="d9">[24012764, 24012765, 24012766]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">['Valentinianweg', 'Cusanusstraße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -30089,7 +30089,7 @@
     </edge>
     <edge source="260402101" target="260402060" id="0">
       <data key="d9">[24012768, 24012779]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Valeriusstraße</data>
       <data key="d19">4.5</data>
       <data key="d13">False</data>
@@ -30440,7 +30440,7 @@
     <edge source="260770592" target="260770750" id="0">
       <data key="d9">[728702561, 24045739]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Pellinger Straße</data>
       <data key="d13">False</data>
@@ -30482,7 +30482,7 @@
     <edge source="260770594" target="3253570352" id="0">
       <data key="d9">[480070847, 728702559]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d17">B 268</data>
       <data key="d13">False</data>
@@ -30587,10 +30587,10 @@
     </edge>
     <edge source="260770658" target="3433390208" id="0">
       <data key="d9">[24045779, 336282266, 336282265, 580546362, 583898686]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">30</data>
-      <data key="d12">['Peter-Scholzen-Straße', 'Wilhelm-Deuser-Straße']</data>
+      <data key="d12">['Wilhelm-Deuser-Straße', 'Peter-Scholzen-Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">465.777251422944</data>
@@ -30800,7 +30800,7 @@
     </edge>
     <edge source="260770695" target="5299242351" id="0">
       <data key="d9">[24045754, 24045755]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">30</data>
       <data key="d12">Fritz-Quant-Straße</data>
@@ -31057,7 +31057,7 @@
     <edge source="260770750" target="260770592" id="0">
       <data key="d9">[728702561, 24045739]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Pellinger Straße</data>
       <data key="d13">False</data>
@@ -31584,7 +31584,7 @@
       <data key="d16">30</data>
       <data key="d12">Medardstraße</data>
       <data key="d13">False</data>
-      <data key="d19">['9.2', '7']</data>
+      <data key="d19">['7', '9.2']</data>
       <data key="d14">[False, True]</data>
       <data key="d15">281.31653844504376</data>
       <data key="d18">LINESTRING (6.6282335 49.73287, 6.6282187 49.7327699, 6.6282123 49.7327269, 6.6281721 49.7323605, 6.6281647 49.7322932, 6.628148 49.7321408, 6.6281394 49.7320647, 6.6281216 49.7319083, 6.6281048 49.73176, 6.6281005 49.7317217, 6.6280634 49.7315252, 6.628059 49.7315057, 6.6280535 49.7314772, 6.6280405 49.7314094, 6.6280711 49.7313278, 6.6281055 49.7312692, 6.6281385 49.7312261, 6.6281787 49.7311802, 6.6282558 49.73111, 6.6283852 49.7309956, 6.6284265 49.7309594, 6.628466 49.7309143, 6.6284801 49.7308801, 6.6284898 49.7308404, 6.6284938 49.7308014, 6.6284898 49.7307572, 6.6284777 49.7307187, 6.6284338 49.7306577, 6.6283386 49.7305732, 6.6281981 49.7304924)</data>
@@ -31611,7 +31611,7 @@
     <edge source="261722465" target="1561307374" id="0">
       <data key="d9">[24162969, 32134117]</data>
       <data key="d10">residential</data>
-      <data key="d16">['30', '20']</data>
+      <data key="d16">['20', '30']</data>
       <data key="d12">Im Schammat</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -31711,7 +31711,7 @@
       <data key="d19">6</data>
       <data key="d14">True</data>
       <data key="d15">208.78140637688412</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d18">LINESTRING (6.6298393 49.7371394, 6.6301892 49.7376278, 6.6302343 49.7376908, 6.6306519 49.7382549, 6.6308167 49.7384424, 6.6309652 49.7386403, 6.630997 49.7386848, 6.6311038 49.7388292)</data>
     </edge>
     <edge source="261727184" target="260770594" id="0">
@@ -31877,7 +31877,7 @@
       <data key="d10">residential</data>
       <data key="d12">Peter-Scholzen-Straße</data>
       <data key="d13">False</data>
-      <data key="d19">['3', '2.9', '2.8', '3.4']</data>
+      <data key="d19">['3.4', '2.9', '2.8', '3']</data>
       <data key="d14">True</data>
       <data key="d15">623.4944335731393</data>
       <data key="d20">yes</data>
@@ -31897,7 +31897,7 @@
       <data key="d9">[35008795, 518014669, 336387654, 518014671]</data>
       <data key="d10">residential</data>
       <data key="d12">Peter-Scholzen-Straße</data>
-      <data key="d19">['3', '2.9', '2.8', '3.4']</data>
+      <data key="d19">['3.4', '2.8', '2.9', '3']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">623.4944335731392</data>
@@ -32153,7 +32153,7 @@
       <data key="d9">[42108714, 24237172]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Morgenweg', 'Osbüsch']</data>
+      <data key="d12">['Osbüsch', 'Morgenweg']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">376.6862350749917</data>
@@ -32222,7 +32222,7 @@
       <data key="d9">[42108714, 24237172]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Morgenweg', 'Osbüsch']</data>
+      <data key="d12">['Osbüsch', 'Morgenweg']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">376.68623507499177</data>
@@ -32917,7 +32917,7 @@
     </edge>
     <edge source="262552363" target="262552374" id="0">
       <data key="d9">[24250497, 24250463]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Georgstraße</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -33033,7 +33033,7 @@
     </edge>
     <edge source="262552374" target="262552363" id="0">
       <data key="d9">[24250497, 24250463]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">Georgstraße</data>
       <data key="d13">False</data>
@@ -33072,8 +33072,8 @@
     </edge>
     <edge source="262552395" target="4539580113" id="0">
       <data key="d9">[24250466, 24250475]</data>
-      <data key="d10">['residential', 'living_street']</data>
-      <data key="d12">['Lärchenweg', 'Nicetiusstraße']</data>
+      <data key="d10">['living_street', 'residential']</data>
+      <data key="d12">['Nicetiusstraße', 'Lärchenweg']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">234.38578106235843</data>
@@ -33762,7 +33762,7 @@
     <edge source="263008397" target="6672685889" id="0">
       <data key="d9">[709802212, 709802206]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Am Mariahof</data>
       <data key="d13">False</data>
@@ -33925,7 +33925,7 @@
     <edge source="266464231" target="2896006470" id="0">
       <data key="d9">[702278923, 508920436, 508920437, 1584482262, 1584482263, 459041461, 466904476]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Servaisstraße</data>
       <data key="d13">False</data>
@@ -33947,7 +33947,7 @@
     <edge source="266464231" target="1462171986" id="0">
       <data key="d9">[1584482291, 134266565, 668625070]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
@@ -34143,7 +34143,7 @@
     </edge>
     <edge source="266464259" target="78265692" id="0">
       <data key="d9">[10511925, 330889661]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Zurmaiener Straße</data>
@@ -34188,8 +34188,8 @@
     <edge source="267876675" target="3253570353" id="0">
       <data key="d9">[520273024, 500365005, 27513679, 27513680, 367675836]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d13">True</data>
       <data key="d17">B 51</data>
       <data key="d14">False</data>
@@ -34793,7 +34793,7 @@
       <data key="d9">[36934896, 37075806]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Am Hötzberg', 'Tarforster Straße']</data>
+      <data key="d12">['Tarforster Straße', 'Am Hötzberg']</data>
       <data key="d17">K 12</data>
       <data key="d19">5.5</data>
       <data key="d13">False</data>
@@ -34865,9 +34865,9 @@
       <data key="d9">[25022896, 25022883]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Am Hötzberg', 'Zum Schombert']</data>
+      <data key="d12">['Zum Schombert', 'Am Hötzberg']</data>
       <data key="d13">False</data>
-      <data key="d19">['2.2', '4']</data>
+      <data key="d19">['4', '2.2']</data>
       <data key="d14">True</data>
       <data key="d15">276.35416692425457</data>
       <data key="d18">LINESTRING (6.7018793 49.7439406, 6.7021064 49.7432926, 6.702284 49.7429318, 6.702432 49.7425635, 6.7027637 49.7420047, 6.7028851 49.741765, 6.7026425 49.7416237)</data>
@@ -34876,7 +34876,7 @@
       <data key="d9">[25022896, 25022883]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Am Hötzberg', 'Zum Schombert']</data>
+      <data key="d12">['Zum Schombert', 'Am Hötzberg']</data>
       <data key="d13">False</data>
       <data key="d19">['4', '2.2']</data>
       <data key="d14">False</data>
@@ -34969,7 +34969,7 @@
     <edge source="272065877" target="290986279" id="0">
       <data key="d9">[1363537906, 152948565]</data>
       <data key="d10">residential</data>
-      <data key="d16">['30', '7']</data>
+      <data key="d16">['7', '30']</data>
       <data key="d12">Zum Schombert</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -35272,7 +35272,7 @@
       <data key="d9">[155799266, 44184763]</data>
       <data key="d10">tertiary</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Eurener Straße', 'Eisenbahnstraße']</data>
+      <data key="d12">['Eisenbahnstraße', 'Eurener Straße']</data>
       <data key="d13">False</data>
       <data key="d17">K 4</data>
       <data key="d14">[False, True]</data>
@@ -35380,7 +35380,7 @@
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">205.4302676684366</data>
-      <data key="d19">['4', '3.4', '7']</data>
+      <data key="d19">['3.4', '7', '4']</data>
       <data key="d18">LINESTRING (6.6061872 49.7530809, 6.6064163 49.7530405, 6.6066117 49.7530618, 6.6079179 49.7534922, 6.6080716 49.753552, 6.6084288 49.753649, 6.608661 49.7536605, 6.6088171 49.7536454)</data>
     </edge>
     <edge source="276074001" target="6938031846" id="0">
@@ -35429,7 +35429,7 @@
     <edge source="277264430" target="727660039" id="0">
       <data key="d9">[548550497, 492793233, 25440940]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Castelforte-Straße</data>
       <data key="d13">True</data>
@@ -35604,7 +35604,7 @@
     </edge>
     <edge source="277282522" target="5181900460" id="0">
       <data key="d9">[25442784, 534278170, 534278171]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d16">20</data>
       <data key="d12">Am Forst</data>
       <data key="d13">False</data>
@@ -35615,7 +35615,7 @@
     <edge source="277282522" target="3124363628" id="0">
       <data key="d9">[547438197, 547438189, 547438190]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Filscher Wäldchen</data>
       <data key="d13">False</data>
@@ -35627,7 +35627,7 @@
     <edge source="277282522" target="5181247049" id="0">
       <data key="d9">[547438193, 533121833]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Filscher Wäldchen</data>
       <data key="d13">False</data>
@@ -36673,7 +36673,7 @@
     <edge source="277731281" target="3124332816" id="0">
       <data key="d9">[555187209, 555187210, 555187211]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -37086,7 +37086,7 @@
     <edge source="278557813" target="278557811" id="0">
       <data key="d9">[25556665, 25556666]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Neuwiese', 'Kaseler Weg']</data>
+      <data key="d12">['Kaseler Weg', 'Neuwiese']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">75.76734653777012</data>
@@ -37157,8 +37157,8 @@
     <edge source="278557820" target="278582634" id="0">
       <data key="d9">[61888492, 43949957]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Kaseler Weg', 'Andreasstraße']</data>
-      <data key="d19">['5.5', '4.4']</data>
+      <data key="d12">['Andreasstraße', 'Kaseler Weg']</data>
+      <data key="d19">['4.4', '5.5']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">83.23352636450232</data>
@@ -37371,7 +37371,7 @@
       <data key="d9">[773107848, 25443481]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Treinenfeld', 'Zum Schellberg']</data>
+      <data key="d12">['Zum Schellberg', 'Treinenfeld']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">195.58099257804446</data>
@@ -37445,7 +37445,7 @@
       <data key="d9">[773107848, 25443481]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Treinenfeld', 'Zum Schellberg']</data>
+      <data key="d12">['Zum Schellberg', 'Treinenfeld']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">195.58099257804446</data>
@@ -37593,8 +37593,8 @@
       <data key="d9">[61888492, 43949957]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Kaseler Weg', 'Andreasstraße']</data>
-      <data key="d19">['5.5', '4.4']</data>
+      <data key="d12">['Andreasstraße', 'Kaseler Weg']</data>
+      <data key="d19">['4.4', '5.5']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">83.23352636450232</data>
@@ -37649,7 +37649,7 @@
     <edge source="278582673" target="278582650" id="0">
       <data key="d9">[25558984, 25558983]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['An der Mäswiese', 'Zum Wingertsberg']</data>
+      <data key="d12">['Zum Wingertsberg', 'An der Mäswiese']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">219.95145392621697</data>
@@ -37940,7 +37940,7 @@
       <data key="d9">[660170152, 660170157, 345025743]</data>
       <data key="d10">secondary</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '100']</data>
+      <data key="d16">['100', '50']</data>
       <data key="d13">False</data>
       <data key="d17">L 43</data>
       <data key="d14">False</data>
@@ -37974,7 +37974,7 @@
       <data key="d9">[535270977, 65403042, 166095910, 251482803, 196795199]</data>
       <data key="d20">yes</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Bitburger Straße</data>
       <data key="d13">False</data>
@@ -38008,7 +38008,7 @@
     <edge source="279803147" target="11765859771" id="0">
       <data key="d9">[1266744281, 1266744282, 127623014]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Böhmerstraße</data>
       <data key="d13">False</data>
@@ -39042,7 +39042,7 @@
     <edge source="282041431" target="335919460" id="0">
       <data key="d9">[550494819, 25858244, 51315772]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Olewiger Straße</data>
       <data key="d17">L 143</data>
@@ -39311,9 +39311,9 @@
     <edge source="282300931" target="1586344101" id="0">
       <data key="d9">[125663440, 9875249, 125663443, 397501268, 739655802, 151290975]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
-      <data key="d12">['Zewener Straße', 'Luxemburger Straße']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
+      <data key="d12">['Luxemburger Straße', 'Zewener Straße']</data>
       <data key="d13">False</data>
       <data key="d17">B 49</data>
       <data key="d14">[False, True]</data>
@@ -39357,7 +39357,7 @@
     <edge source="282301836" target="20834598" id="0">
       <data key="d9">[48963484, 739662239]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zewener Straße</data>
       <data key="d13">False</data>
@@ -39571,7 +39571,7 @@
     </edge>
     <edge source="283292875" target="297105501" id="0">
       <data key="d9">[383241523, 92788166, 32425591]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
       <data key="d12">Mäusheckerweg</data>
@@ -39661,7 +39661,7 @@
     <edge source="285605172" target="3433515366" id="0">
       <data key="d9">[336296058, 336296051, 365965437]</data>
       <data key="d10">primary_link</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d12">In den Moselauen</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
@@ -39756,8 +39756,8 @@
     </edge>
     <edge source="285605746" target="207507512" id="0">
       <data key="d9">[26095013, 1032602643, 1032602644, 1032602646, 1032602647, 24908342, 329152665]</data>
-      <data key="d10">['residential', 'unclassified']</data>
-      <data key="d16">['50', '30', '10']</data>
+      <data key="d10">['unclassified', 'residential']</data>
+      <data key="d16">['10', '50', '30']</data>
       <data key="d12">['Vor Plein', 'Gutenbergstraße', 'Promilleweg']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -40279,7 +40279,7 @@
     </edge>
     <edge source="285606408" target="285606669" id="0">
       <data key="d9">[429514194, 410877964]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Wasserbilliger Straße</data>
       <data key="d13">False</data>
@@ -40342,7 +40342,7 @@
       <data key="d9">[48963480, 279790766, 26095032]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Kanzelstraße', 'Amselweg']</data>
+      <data key="d12">['Amselweg', 'Kanzelstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">289.66180516414727</data>
@@ -40739,7 +40739,7 @@
     <edge source="285606657" target="321330319" id="0">
       <data key="d9">[739663320, 29214810]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">False</data>
@@ -40761,7 +40761,7 @@
     </edge>
     <edge source="285606669" target="285606408" id="0">
       <data key="d9">[429514194, 410877964]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Wasserbilliger Straße</data>
@@ -40826,8 +40826,8 @@
       <data key="d9">[338043808, 429156968, 29236585, 29236586, 125663442, 517009490, 1028118461, 1028118462, 338043807]</data>
       <data key="d10">primary</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '70']</data>
-      <data key="d12">['Zewener Straße', 'Wasserbilliger Straße']</data>
+      <data key="d16">['70', '50']</data>
+      <data key="d12">['Wasserbilliger Straße', 'Zewener Straße']</data>
       <data key="d17">B 49</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -41914,7 +41914,7 @@
     <edge source="289519495" target="289519665" id="0">
       <data key="d9">[26424705, 26424715]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Addi-Merten-Straße', 'Jakob-Schwarzkopf-Straße']</data>
+      <data key="d12">['Jakob-Schwarzkopf-Straße', 'Addi-Merten-Straße']</data>
       <data key="d19">5.3</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -41933,7 +41933,7 @@
     <edge source="289519665" target="289519495" id="0">
       <data key="d9">[26424705, 26424715]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Addi-Merten-Straße', 'Jakob-Schwarzkopf-Straße']</data>
+      <data key="d12">['Jakob-Schwarzkopf-Straße', 'Addi-Merten-Straße']</data>
       <data key="d19">5.3</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -42009,8 +42009,8 @@
     <edge source="289519716" target="2231133998" id="0">
       <data key="d9">[218220073, 213412034]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Peter-Joseph-Lenné-Straße', 'Kuno-Stapel-Straße']</data>
-      <data key="d19">['5', '4.2']</data>
+      <data key="d12">['Kuno-Stapel-Straße', 'Peter-Joseph-Lenné-Straße']</data>
+      <data key="d19">['4.2', '5']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">248.22638490324854</data>
@@ -42815,7 +42815,7 @@
       <data key="d9">[26534773, 26534772, 1128049948, 1128019846]</data>
       <data key="d10">living_street</data>
       <data key="d12">Auf der Ayl</data>
-      <data key="d19">['4.8', '4.9', '4.5']</data>
+      <data key="d19">['4.9', '4.8', '4.5']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">505.2360064340954</data>
@@ -42941,7 +42941,7 @@
     <edge source="290986279" target="272065877" id="0">
       <data key="d9">[1363537906, 152948565]</data>
       <data key="d10">residential</data>
-      <data key="d16">['30', '7']</data>
+      <data key="d16">['7', '30']</data>
       <data key="d12">Zum Schombert</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -42961,7 +42961,7 @@
     </edge>
     <edge source="290989435" target="290989560" id="0">
       <data key="d9">[25488065, 26548932, 1125279309]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Im Treff</data>
       <data key="d19">['6', '5.2']</data>
       <data key="d13">False</data>
@@ -42993,7 +42993,7 @@
     </edge>
     <edge source="290989560" target="290989435" id="0">
       <data key="d9">[25488065, 26548932, 1125279309]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">Im Treff</data>
       <data key="d19">['6', '5.2']</data>
@@ -43048,7 +43048,7 @@
     <edge source="292256497" target="247384491" id="0">
       <data key="d9">[741631080, 1123677979, 366693212]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kölner Straße</data>
       <data key="d13">False</data>
@@ -43386,7 +43386,7 @@
     </edge>
     <edge source="294756073" target="7069892524" id="0">
       <data key="d9">[19846651, 26839231]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Pestalozzistraße</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -43396,7 +43396,7 @@
     </edge>
     <edge source="295143609" target="3470751436" id="0">
       <data key="d9">[32341137, 339863241]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">366.0569647827532</data>
@@ -43417,7 +43417,7 @@
     </edge>
     <edge source="295143609" target="1501483036" id="0">
       <data key="d9">[26934968, 42917678]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
@@ -43440,7 +43440,7 @@
     </edge>
     <edge source="295143613" target="537506319" id="0">
       <data key="d9">[42917681, 548333597]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
       <data key="d13">False</data>
@@ -43451,7 +43451,7 @@
     </edge>
     <edge source="295143613" target="537506323" id="0">
       <data key="d9">[548333592, 548333598]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
       <data key="d13">False</data>
@@ -43558,7 +43558,7 @@
       <data key="d10">living_street</data>
       <data key="d12">Balthasar-Neumann-Straße</data>
       <data key="d13">True</data>
-      <data key="d19">['6', '3.5', '4.6']</data>
+      <data key="d19">['4.6', '6', '3.5']</data>
       <data key="d14">False</data>
       <data key="d15">150.57944948971587</data>
       <data key="d18">LINESTRING (6.6548311 49.7637045, 6.6543095 49.7634, 6.6540154 49.7632283, 6.6537021 49.763056, 6.6535341 49.7630389, 6.6534471 49.7629939, 6.653217 49.7628656)</data>
@@ -43868,7 +43868,7 @@
     <edge source="297105432" target="1631637820" id="0">
       <data key="d9">[577172569, 702270663]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Biewerer Straße</data>
       <data key="d13">False</data>
@@ -43930,7 +43930,7 @@
     <edge source="297105495" target="478929767" id="0">
       <data key="d9">[702270664, 23069116]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ehranger Straße</data>
       <data key="d13">False</data>
@@ -43973,7 +43973,7 @@
     </edge>
     <edge source="297105501" target="283292875" id="0">
       <data key="d9">[383241523, 92788166, 32425591]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
       <data key="d12">Mäusheckerweg</data>
@@ -43998,7 +43998,7 @@
       <data key="d9">[1288953352, 38777380, 38777381, 26532199]</data>
       <data key="d10">residential</data>
       <data key="d12">Am Bahndamm</data>
-      <data key="d19">['2.7', '6']</data>
+      <data key="d19">['6', '2.7']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">445.41929166974563</data>
@@ -44022,7 +44022,7 @@
       <data key="d9">[702270660, 44781852]</data>
       <data key="d10">unclassified</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '100']</data>
+      <data key="d16">['100', '50']</data>
       <data key="d12">Mäusheckerweg</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -44111,7 +44111,7 @@
       <data key="d10">primary</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
-      <data key="d12">['Johanniterufer', 'Krahnenufer']</data>
+      <data key="d12">['Krahnenufer', 'Johanniterufer']</data>
       <data key="d13">True</data>
       <data key="d17">B 49</data>
       <data key="d14">False</data>
@@ -44131,7 +44131,7 @@
     <edge source="300014890" target="3258357802" id="0">
       <data key="d9">[267364324, 541720365]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Krahnenufer</data>
       <data key="d13">True</data>
@@ -44212,7 +44212,7 @@
     <edge source="302048803" target="5071256337" id="0">
       <data key="d9">[367673645, 5132853, 380589245]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Pacelliufer</data>
       <data key="d13">True</data>
@@ -44272,7 +44272,7 @@
     </edge>
     <edge source="303945489" target="303975780" id="0">
       <data key="d9">[154702984, 742608992, 27678542]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">['Granastraße', 'Markusstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -44393,8 +44393,8 @@
     </edge>
     <edge source="303975780" target="303945489" id="0">
       <data key="d9">[742608992, 154702984, 27678542]</data>
-      <data key="d10">['residential', 'living_street']</data>
-      <data key="d12">['Granastraße', 'Markusstraße']</data>
+      <data key="d10">['living_street', 'residential']</data>
+      <data key="d12">['Markusstraße', 'Granastraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">173.91891395136943</data>
@@ -44528,7 +44528,7 @@
       <data key="d9">[478033314, 44185124, 23617678, 23617679, 7996752]</data>
       <data key="d10">secondary</data>
       <data key="d16">30</data>
-      <data key="d12">['Rheinstraße', 'Ruwerer Straße']</data>
+      <data key="d12">['Ruwerer Straße', 'Rheinstraße']</data>
       <data key="d17">L 145</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -44549,7 +44549,7 @@
     <edge source="315003635" target="258160388" id="0">
       <data key="d9">[61113802, 542479146]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Parkstraße</data>
       <data key="d13">False</data>
@@ -44778,7 +44778,7 @@
     <edge source="318550725" target="5188754889" id="0">
       <data key="d9">[407197536, 778831393, 535270947, 345041316, 535270952, 535270963, 498116473, 407197533]</data>
       <data key="d10">primary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">B 51</data>
@@ -44839,9 +44839,9 @@
     <edge source="319621300" target="319621300" id="0">
       <data key="d9">[572444142, 572444141, 29058790, 823710351]</data>
       <data key="d10">residential</data>
-      <data key="d16">['50', '20']</data>
+      <data key="d16">['20', '50']</data>
       <data key="d12">Behringstraße</data>
-      <data key="d19">['7.4', '7.5', '6.4']</data>
+      <data key="d19">['6.4', '7.4', '7.5']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">80.92511852205172</data>
@@ -44850,9 +44850,9 @@
     <edge source="319621300" target="319621300" id="1">
       <data key="d9">[29058790, 572444141, 572444142, 823710351]</data>
       <data key="d10">residential</data>
-      <data key="d16">['50', '20']</data>
+      <data key="d16">['20', '50']</data>
       <data key="d12">Behringstraße</data>
-      <data key="d19">['6.4', '7.4', '7.5']</data>
+      <data key="d19">['7.4', '6.4', '7.5']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">80.92511852205172</data>
@@ -44902,7 +44902,7 @@
       <data key="d9">[29156784, 23026563]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Steilstraße', 'Zum Schloßpark']</data>
+      <data key="d12">['Zum Schloßpark', 'Steilstraße']</data>
       <data key="d13">False</data>
       <data key="d19">4</data>
       <data key="d14">False</data>
@@ -44934,7 +44934,7 @@
     <edge source="321330319" target="285606657" id="0">
       <data key="d9">[739663320, 29214810]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">False</data>
@@ -44956,7 +44956,7 @@
     <edge source="321745322" target="6827641965" id="0">
       <data key="d9">[728762249, 432521915, 24045742, 55606335]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">B 268</data>
@@ -45053,7 +45053,7 @@
     <edge source="322005561" target="20909583" id="0">
       <data key="d9">[845599472, 348744832, 44048573]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Südallee</data>
       <data key="d13">True</data>
@@ -45356,7 +45356,7 @@
     <edge source="335919460" target="282041431" id="0">
       <data key="d9">[25858244, 550494819, 51315772]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Olewiger Straße</data>
       <data key="d17">L 143</data>
@@ -45573,7 +45573,7 @@
     <edge source="343376374" target="458278462" id="0">
       <data key="d9">[1041678145, 30883570, 38685267, 1041678146]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d17">B 51</data>
@@ -45590,7 +45590,7 @@
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">691.1566500238323</data>
-      <data key="d19">['2.6', '4.2']</data>
+      <data key="d19">['4.2', '2.6']</data>
       <data key="d18">LINESTRING (6.6317686 49.7690959, 6.6317344 49.7691899, 6.6317403 49.7695897, 6.6317996 49.7699559, 6.6320254 49.7706149, 6.6319933 49.7706547, 6.6319537 49.7706903, 6.6317795 49.7707558, 6.631582 49.7707879, 6.6308344 49.7709094, 6.6299306 49.7710693, 6.6291784 49.7712022, 6.6290844 49.7712195, 6.6286819 49.771299, 6.6286053 49.7713228, 6.628453 49.7713787, 6.6283766 49.7714275, 6.6281706 49.7715469, 6.6278143 49.7717927, 6.6274882 49.7720049, 6.6272303 49.7720762, 6.6269654 49.7721191, 6.6267786 49.7721313, 6.6263263 49.7721608, 6.62614 49.7722079, 6.6259131 49.7724216, 6.6257747 49.7725679)</data>
     </edge>
     <edge source="343477394" target="246805572" id="0">
@@ -45711,7 +45711,7 @@
     <edge source="343600047" target="1384066168" id="0">
       <data key="d9">[30907960, 504763891]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Schöndorfer Straße</data>
       <data key="d13">True</data>
@@ -45768,7 +45768,7 @@
     <edge source="343600057" target="3312613110" id="0">
       <data key="d9">[504763902, 27171051, 290047126, 550497082, 550497083, 504763900, 205357278]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Wasserweg</data>
       <data key="d13">False</data>
@@ -45984,7 +45984,7 @@
     <edge source="344308854" target="1417402030" id="0">
       <data key="d9">[13982905, 404615457]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Jakobstraße', 'Wilhelm-Rautenstrauch-Straße']</data>
+      <data key="d12">['Wilhelm-Rautenstrauch-Straße', 'Jakobstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">100.58795358534199</data>
@@ -46115,7 +46115,7 @@
     <edge source="354422238" target="20834590" id="0">
       <data key="d9">[164816763, 492796221]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -46151,7 +46151,7 @@
       <data key="d9">[248634496, 248634820, 248634821, 248634822, 19532241]</data>
       <data key="d10">residential</data>
       <data key="d12">Auf der Jüngt</data>
-      <data key="d19">['5.2', '4.3', '4.5']</data>
+      <data key="d19">['4.3', '4.5', '5.2']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">711.8745717022795</data>
@@ -46881,7 +46881,7 @@
     <edge source="369042978" target="564725715" id="0">
       <data key="d9">[44426517, 32766327]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Kirschengrabenstraße', 'Breitenbachstraße']</data>
+      <data key="d12">['Breitenbachstraße', 'Kirschengrabenstraße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">137.59575160425803</data>
@@ -46922,7 +46922,7 @@
     </edge>
     <edge source="369045692" target="387629972" id="0">
       <data key="d9">[759399206, 759399207]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">30</data>
       <data key="d12">Franziskusstraße</data>
@@ -47594,7 +47594,7 @@
     </edge>
     <edge source="380401588" target="380401590" id="0">
       <data key="d9">[33429988, 42146805]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d12">Kenner Weg</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -47614,7 +47614,7 @@
     <edge source="380401590" target="380401588" id="0">
       <data key="d9">[33429988, 42146805]</data>
       <data key="d22">agricultural</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">52.732699668800436</data>
@@ -48370,7 +48370,7 @@
     </edge>
     <edge source="387629972" target="369045692" id="0">
       <data key="d9">[759399206, 759399207]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d11">2</data>
       <data key="d12">Franziskusstraße</data>
       <data key="d13">False</data>
@@ -49162,7 +49162,7 @@
     <edge source="458278462" target="343376374" id="0">
       <data key="d9">[1041678145, 30883570, 1041678146, 38685267]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d17">B 51</data>
@@ -49276,7 +49276,7 @@
     </edge>
     <edge source="459906300" target="459906367" id="0">
       <data key="d9">[38777392, 38777393, 211445986, 38777391]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d12">Büschweg</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -49286,7 +49286,7 @@
     </edge>
     <edge source="459906367" target="459906300" id="0">
       <data key="d9">[38777392, 38777393, 211445986, 38777391]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">309.498454637851</data>
@@ -50454,7 +50454,7 @@
       <data key="d9">[883156274, 38926581]</data>
       <data key="d10">residential</data>
       <data key="d12">Tempelweg</data>
-      <data key="d19">['5.1', '4.6']</data>
+      <data key="d19">['4.6', '5.1']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">136.38343695189025</data>
@@ -50485,7 +50485,7 @@
       <data key="d10">residential</data>
       <data key="d16">30</data>
       <data key="d12">Tempelweg</data>
-      <data key="d19">['5.1', '4.6']</data>
+      <data key="d19">['4.6', '5.1']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">136.38343695189025</data>
@@ -50624,7 +50624,7 @@
     </edge>
     <edge source="462591372" target="253167389" id="0">
       <data key="d9">[813943141, 38926590]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d12">Am Irrbach</data>
       <data key="d19">4.1</data>
       <data key="d13">False</data>
@@ -50770,7 +50770,7 @@
     <edge source="478929767" target="297105495" id="0">
       <data key="d9">[702270664, 23069116]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ehranger Straße</data>
       <data key="d13">False</data>
@@ -50861,7 +50861,7 @@
     <edge source="482373525" target="9588488758" id="0">
       <data key="d9">[43950239, 383652982, 547443543]</data>
       <data key="d10">secondary</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Gustav-Heinemann-Straße</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -51046,7 +51046,7 @@
     <edge source="536362433" target="1372785586" id="0">
       <data key="d9">[42853444, 42853447]</data>
       <data key="d10">unclassified</data>
-      <data key="d12">['Ostkai', 'Montanstraße']</data>
+      <data key="d12">['Montanstraße', 'Ostkai']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">1142.525305693773</data>
@@ -51057,7 +51057,7 @@
     <edge source="536362439" target="6261462965" id="0">
       <data key="d9">[26532213, 668631429]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Hafenstraße</data>
       <data key="d13">False</data>
@@ -51226,7 +51226,7 @@
     </edge>
     <edge source="537506319" target="295143613" id="0">
       <data key="d9">[42917681, 548333597]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Vordere Heide</data>
       <data key="d13">False</data>
@@ -51288,7 +51288,7 @@
     </edge>
     <edge source="537506323" target="295143613" id="0">
       <data key="d9">[548333592, 548333598]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Zum Ehranger Wald</data>
       <data key="d13">False</data>
@@ -51536,7 +51536,7 @@
       <data key="d9">[548337217, 548333594, 42917677]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Zum Ehranger Wald', 'Tannenweg']</data>
+      <data key="d12">['Tannenweg', 'Zum Ehranger Wald']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">167.40632254087407</data>
@@ -51857,7 +51857,7 @@
     <edge source="564725715" target="4477022275" id="0">
       <data key="d9">[371991256, 44426517]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Breitenbachstraße', 'Lindenplatz']</data>
+      <data key="d12">['Lindenplatz', 'Breitenbachstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">152.55679081083662</data>
@@ -51887,7 +51887,7 @@
     <edge source="566055315" target="3488897505" id="0">
       <data key="d9">[84596735, 341802501, 140503919]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">70</data>
       <data key="d17">B 53</data>
       <data key="d13">False</data>
@@ -52245,7 +52245,7 @@
     <edge source="571363040" target="6261406057" id="0">
       <data key="d9">[134266572, 668625037, 316044951, 316044953, 668625053]</data>
       <data key="d10">primary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">70</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
@@ -52842,7 +52842,7 @@
       <data key="d9">[50290176, 813943143]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Gneisenaustraße', 'Am Irminenwingert']</data>
+      <data key="d12">['Am Irminenwingert', 'Gneisenaustraße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">259.3487707857901</data>
@@ -52861,7 +52861,7 @@
       <data key="d9">[23382008, 23382010]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Blücherstraße', 'Am Irminenwingert']</data>
+      <data key="d12">['Am Irminenwingert', 'Blücherstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">146.9642307296985</data>
@@ -52870,7 +52870,7 @@
     <edge source="639010941" target="639005954" id="0">
       <data key="d9">[50290176, 813943143]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Gneisenaustraße', 'Am Irminenwingert']</data>
+      <data key="d12">['Am Irminenwingert', 'Gneisenaustraße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">259.3487707857901</data>
@@ -53126,7 +53126,7 @@
       <data key="d9">[161572603, 23068901]</data>
       <data key="d10">secondary</data>
       <data key="d16">50</data>
-      <data key="d12">['Koblenzer Straße', 'Quinter Straße']</data>
+      <data key="d12">['Quinter Straße', 'Koblenzer Straße']</data>
       <data key="d17">L 48</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -53225,7 +53225,7 @@
     <edge source="703148390" target="274570421" id="0">
       <data key="d9">[25186986, 303962679]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Hanns-Martin-Schleyer-Straße', 'Hans-Bohr-Straße']</data>
+      <data key="d12">['Hans-Bohr-Straße', 'Hanns-Martin-Schleyer-Straße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">346.5082446257913</data>
@@ -53398,7 +53398,7 @@
     </edge>
     <edge source="728843739" target="728844733" id="0">
       <data key="d9">[613094337, 1581859565]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Ruwermündung</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -53432,7 +53432,7 @@
     </edge>
     <edge source="728844733" target="728843739" id="0">
       <data key="d9">[613094337, 1581859565]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Ruwermündung</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -53493,7 +53493,7 @@
     <edge source="728858972" target="1385111634" id="0">
       <data key="d9">[313972826, 313972819, 268277021, 339550459]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zurmaiener Straße</data>
       <data key="d13">True</data>
@@ -53505,7 +53505,7 @@
     <edge source="728858972" target="258171478" id="0">
       <data key="d9">[740847497, 740847498, 1124774928, 1124774929, 32211412]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">An der Hospitalsmühle</data>
       <data key="d13">False</data>
@@ -53708,7 +53708,7 @@
     <edge source="979486510" target="20833954" id="0">
       <data key="d9">[1574339885, 33275446, 1041512478]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Robert-Schuman-Allee</data>
       <data key="d13">False</data>
@@ -53976,7 +53976,7 @@
     <edge source="1064949943" target="3488893783" id="0">
       <data key="d9">[341802498, 341807219, 341802493]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d12">Eltzstraße</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -53986,8 +53986,8 @@
     <edge source="1102913770" target="5181247067" id="0">
       <data key="d9">[534197250, 29283634, 534197246, 534197247]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
       <data key="d14">False</data>
@@ -53997,7 +53997,7 @@
     <edge source="1102913770" target="1370184381" id="0">
       <data key="d9">[29285136, 534278193, 534197250, 383652986]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">['100', '70']</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -54069,7 +54069,7 @@
     <edge source="1124906767" target="152668306" id="0">
       <data key="d9">[1238134593, 662137438]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -54102,7 +54102,7 @@
       <data key="d10">residential</data>
       <data key="d11">2</data>
       <data key="d16">30</data>
-      <data key="d12">['Auf der Bausch', 'Layweg']</data>
+      <data key="d12">['Layweg', 'Auf der Bausch']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">973.8297409221159</data>
@@ -54293,7 +54293,7 @@
     <edge source="1270796523" target="6925602809" id="0">
       <data key="d9">[48963492, 566777789]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -54433,7 +54433,7 @@
     <edge source="1287875755" target="6566849020" id="0">
       <data key="d9">[113581819, 365965443]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
@@ -54701,7 +54701,7 @@
     <edge source="1354570701" target="3296399870" id="0">
       <data key="d9">[668625056, 59185473, 25440201, 668625072, 24825972, 322844596, 551286261, 551286263, 551286262]</data>
       <data key="d10">primary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
       <data key="d14">[False, True]</data>
@@ -54841,7 +54841,7 @@
     <edge source="1370184381" target="1102913770" id="0">
       <data key="d9">[29285136, 534278193, 383652986, 534197250]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">['100', '70']</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -54905,7 +54905,7 @@
       <data key="d10">unclassified</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
-      <data key="d12">['Ostkai', 'Montanstraße']</data>
+      <data key="d12">['Montanstraße', 'Ostkai']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">1142.5253056937725</data>
@@ -54959,7 +54959,7 @@
     <edge source="1385111364" target="206350300" id="0">
       <data key="d9">[348777633, 205358206]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Castelforte-Straße</data>
       <data key="d13">True</data>
@@ -55178,7 +55178,7 @@
     <edge source="1404924146" target="258046234" id="0">
       <data key="d9">[740806122, 740806123, 279816671]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Güterstraße</data>
       <data key="d13">False</data>
@@ -55252,7 +55252,7 @@
     <edge source="1413474064" target="20834070" id="0">
       <data key="d9">[315148118, 39177191]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Johanniterufer</data>
       <data key="d13">True</data>
@@ -55264,7 +55264,7 @@
     <edge source="1417402030" target="344308854" id="0">
       <data key="d9">[404615457, 13982905]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Jakobstraße', 'Wilhelm-Rautenstrauch-Straße']</data>
+      <data key="d12">['Wilhelm-Rautenstrauch-Straße', 'Jakobstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">100.58795358534199</data>
@@ -55363,7 +55363,7 @@
     <edge source="1446355178" target="20909541" id="0">
       <data key="d9">[315153901, 1502869660, 142241941, 315153900]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ostallee</data>
       <data key="d13">True</data>
@@ -55402,7 +55402,7 @@
     <edge source="1452826298" target="240736753" id="0">
       <data key="d9">[22392434, 451566293]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Ludwig-Steinbach-Straße', 'Ottostraße']</data>
+      <data key="d12">['Ottostraße', 'Ludwig-Steinbach-Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">374.49764932847734</data>
@@ -55506,7 +55506,7 @@
     <edge source="1462171986" target="266464231" id="0">
       <data key="d9">[1584482291, 134266565, 668625070]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
@@ -55547,7 +55547,7 @@
       <data key="d9">[383652966, 149550247, 1496560265, 741644693, 741644694, 25440760, 25440507, 355040575]</data>
       <data key="d20">yes</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">['100', '70']</data>
       <data key="d17">B 53</data>
       <data key="d13">False</data>
@@ -55717,7 +55717,7 @@
     </edge>
     <edge source="1501483036" target="295143609" id="0">
       <data key="d9">[26934968, 42917678]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
       <data key="d12">Im Karrenbachtal</data>
@@ -55948,7 +55948,7 @@
     <edge source="1561307196" target="1561307718" id="0">
       <data key="d9">[548183521, 319114446]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ascoli Piceno Straße</data>
       <data key="d13">True</data>
@@ -55979,7 +55979,7 @@
     <edge source="1561307374" target="261722465" id="0">
       <data key="d9">[24162969, 32134117]</data>
       <data key="d10">residential</data>
-      <data key="d16">['30', '20']</data>
+      <data key="d16">['20', '30']</data>
       <data key="d12">Im Schammat</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -56081,7 +56081,7 @@
     <edge source="1561307571" target="3255265242" id="0">
       <data key="d9">[742335475, 22923676]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ascoli Piceno Straße</data>
       <data key="d13">True</data>
@@ -56111,7 +56111,7 @@
     </edge>
     <edge source="1561307631" target="76011155" id="0">
       <data key="d9">[27055768, 622435716, 622435717]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Zurlaubener Ufer</data>
       <data key="d13">True</data>
       <data key="d19">['4', '4.3', '3.8']</data>
@@ -56131,7 +56131,7 @@
     <edge source="1561307718" target="20833918" id="0">
       <data key="d9">[548183520, 315141976]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ascoli Piceno Straße</data>
       <data key="d13">True</data>
@@ -56217,7 +56217,7 @@
     <edge source="1580797575" target="6199009592" id="0">
       <data key="d9">[662137424, 662137425]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -56297,9 +56297,9 @@
     <edge source="1586344101" target="282300931" id="0">
       <data key="d9">[125663440, 9875249, 125663443, 397501268, 739655802, 151290975]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
-      <data key="d12">['Zewener Straße', 'Luxemburger Straße']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
+      <data key="d12">['Luxemburger Straße', 'Zewener Straße']</data>
       <data key="d13">False</data>
       <data key="d17">B 49</data>
       <data key="d14">[False, True]</data>
@@ -56906,7 +56906,7 @@
       <data key="d9">[44840006, 19796278]</data>
       <data key="d10">residential</data>
       <data key="d11">1</data>
-      <data key="d12">['Karl-Marx-Straße', 'Bollwerkstraße']</data>
+      <data key="d12">['Bollwerkstraße', 'Karl-Marx-Straße']</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
       <data key="d15">157.95376184704145</data>
@@ -56935,7 +56935,7 @@
     <edge source="1622441974" target="20834108" id="0">
       <data key="d9">[980149598, 8068980, 315143430]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Martinsufer</data>
       <data key="d13">True</data>
@@ -56979,7 +56979,7 @@
     <edge source="1622444428" target="1561307571" id="0">
       <data key="d9">[548183522, 548183523]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ascoli Piceno Straße</data>
       <data key="d13">True</data>
@@ -57248,7 +57248,7 @@
     <edge source="1631637820" target="297105432" id="0">
       <data key="d9">[577172569, 702270663]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Biewerer Straße</data>
       <data key="d13">False</data>
@@ -57358,7 +57358,7 @@
     <edge source="1635678540" target="6449281569" id="0">
       <data key="d9">[331981514, 687923140]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ruwerer Straße</data>
       <data key="d13">False</data>
@@ -57786,7 +57786,7 @@
     <edge source="1651827294" target="344111833" id="0">
       <data key="d9">[152359554, 385579535]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Friedrich-Ebert-Allee</data>
       <data key="d13">True</data>
@@ -57840,7 +57840,7 @@
       <data key="d9">[36934896, 37075806]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Am Hötzberg', 'Tarforster Straße']</data>
+      <data key="d12">['Tarforster Straße', 'Am Hötzberg']</data>
       <data key="d19">5.5</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -58050,10 +58050,10 @@
     </edge>
     <edge source="1707319583" target="259813333" id="0">
       <data key="d9">[23965675, 6073518, 1457033684, 26412437, 26412438, 1156445400]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">Brettenbach</data>
-      <data key="d19">['5', '5.2', '4', '4.6']</data>
+      <data key="d19">['4', '5.2', '4.6', '5']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">629.5463016470361</data>
@@ -58294,7 +58294,7 @@
     <edge source="1725310252" target="1726802775" id="0">
       <data key="d9">[45016256, 1443240267, 333295886]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Hohenzollernstraße</data>
       <data key="d13">False</data>
@@ -58408,7 +58408,7 @@
     <edge source="1726802775" target="1725310252" id="0">
       <data key="d9">[45016256, 1443240267, 333295886]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Hohenzollernstraße</data>
       <data key="d13">False</data>
@@ -58551,7 +58551,7 @@
       <data key="d9">[23897352, 197810125, 536362791]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Dr.-Piro-Straße', 'Südblick', 'Zum Pfahlweiher']</data>
+      <data key="d12">['Zum Pfahlweiher', 'Südblick', 'Dr.-Piro-Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">275.80417680858585</data>
@@ -58951,7 +58951,7 @@
     <edge source="2022645858" target="4450647460" id="0">
       <data key="d9">[448005715, 191675332]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Kyllstraße', 'Schiffen Äcken']</data>
+      <data key="d12">['Schiffen Äcken', 'Kyllstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">49.41289292656165</data>
@@ -59346,7 +59346,7 @@
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">131.04150973188726</data>
-      <data key="d19">['3.9', '5.3']</data>
+      <data key="d19">['5.3', '3.9']</data>
       <data key="d18">LINESTRING (6.6748083 49.7542264, 6.6742954 49.7545052, 6.6743146 49.7545203, 6.6746093 49.7547442, 6.6751203 49.7544656)</data>
     </edge>
     <edge source="2080009596" target="2080009594" id="0">
@@ -59393,7 +59393,7 @@
       <data key="d9">[206531003, 197807821, 206531014]</data>
       <data key="d10">living_street</data>
       <data key="d12">Peter-Thomas-Straße</data>
-      <data key="d19">['3.9', '5.3']</data>
+      <data key="d19">['5.3', '3.9']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">131.04150973188726</data>
@@ -59587,7 +59587,7 @@
       <data key="d10">secondary</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
-      <data key="d12">['Porta-Nigra-Platz', 'Nordallee']</data>
+      <data key="d12">['Nordallee', 'Porta-Nigra-Platz']</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
       <data key="d15">150.5870012617022</data>
@@ -59732,7 +59732,7 @@
     <edge source="2153297318" target="10602539" id="0">
       <data key="d9">[210831361, 504763890, 550497085, 550497086]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Paulinstraße</data>
       <data key="d13">False</data>
@@ -59840,7 +59840,7 @@
     <edge source="2197684628" target="2201770752" id="0">
       <data key="d9">[209564811, 210038782]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Burgstraße', 'Kirchplatz']</data>
+      <data key="d12">['Kirchplatz', 'Burgstraße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">62.92825712317392</data>
@@ -59868,7 +59868,7 @@
     <edge source="2199399947" target="3488897502" id="0">
       <data key="d9">[209749265, 668631421, 668631422, 341802494]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d12">Eltzstraße</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -59896,7 +59896,7 @@
     <edge source="2201770752" target="2197684628" id="0">
       <data key="d9">[209564811, 210038782]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Burgstraße', 'Kirchplatz']</data>
+      <data key="d12">['Kirchplatz', 'Burgstraße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">62.92825712317392</data>
@@ -59905,8 +59905,8 @@
     <edge source="2231133998" target="289519716" id="0">
       <data key="d9">[218220073, 213412034]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Peter-Joseph-Lenné-Straße', 'Kuno-Stapel-Straße']</data>
-      <data key="d19">['5', '4.2']</data>
+      <data key="d12">['Kuno-Stapel-Straße', 'Peter-Joseph-Lenné-Straße']</data>
+      <data key="d19">['4.2', '5']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">248.22638490324857</data>
@@ -59932,10 +59932,10 @@
     <edge source="2293682507" target="101454147" id="0">
       <data key="d9">[1584482323, 1584482326, 1584482327, 643361080, 172524600, 643361083, 238105404, 643361086, 238105406, 238105408, 643361087, 964952138, 562311378, 550676576, 550676579, 1584537957, 550523635, 550523636, 550523637]</data>
       <data key="d10">motorway</data>
-      <data key="d11">['3', '2', '1']</data>
+      <data key="d11">['2', '3', '1']</data>
       <data key="d16">['80', 'none']</data>
       <data key="d13">True</data>
-      <data key="d17">['A 64', 'A 64a']</data>
+      <data key="d17">['A 64a', 'A 64']</data>
       <data key="d14">False</data>
       <data key="d15">4774.278144487473</data>
       <data key="d20">yes</data>
@@ -60010,7 +60010,7 @@
     <edge source="2295721712" target="3488893759" id="0">
       <data key="d9">[113557729, 383652962, 113557730, 341802497, 341802481, 341802489, 38777372, 38777373]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">70</data>
       <data key="d17">B 53</data>
       <data key="d13">False</data>
@@ -60043,7 +60043,7 @@
       <data key="d9">[702270660, 44781852]</data>
       <data key="d10">unclassified</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '100']</data>
+      <data key="d16">['100', '50']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">194.03829691574433</data>
@@ -60093,7 +60093,7 @@
     <edge source="2295732042" target="2896006417" id="0">
       <data key="d9">[668625067, 668625036, 668625044, 285959770, 668625049, 316044954]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
@@ -60424,7 +60424,7 @@
     <edge source="2456850951" target="261722537" id="0">
       <data key="d9">[365965441, 1041662618, 360126881, 157242604]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Medardstraße</data>
       <data key="d13">False</data>
@@ -60497,7 +60497,7 @@
       <data key="d10">primary</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
-      <data key="d12">['Johanniterufer', 'Krahnenufer']</data>
+      <data key="d12">['Krahnenufer', 'Johanniterufer']</data>
       <data key="d13">True</data>
       <data key="d17">B 49</data>
       <data key="d14">False</data>
@@ -60507,7 +60507,7 @@
     <edge source="2760649960" target="59848424" id="0">
       <data key="d9">[383652989, 383652998, 383652991]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -60647,7 +60647,7 @@
     <edge source="2896006417" target="2295732042" id="0">
       <data key="d9">[668625067, 668625036, 668625044, 316044954, 668625049, 285959770]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d17">B 53</data>
       <data key="d13">False</data>
@@ -60712,7 +60712,7 @@
     <edge source="2896006470" target="266464231" id="0">
       <data key="d9">[702278923, 508920436, 508920437, 459041461, 1584482263, 1584482262, 466904476]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Servaisstraße</data>
       <data key="d13">False</data>
@@ -61133,7 +61133,7 @@
       <data key="d9">[25890708, 40089413, 555187198]</data>
       <data key="d10">secondary</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Hunsrückstraße</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -61188,7 +61188,7 @@
     <edge source="3124332816" target="277731281" id="0">
       <data key="d9">[555187209, 555187210, 555187211]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -61199,7 +61199,7 @@
     <edge source="3124363628" target="277282522" id="0">
       <data key="d9">[547438189, 547438197, 547438190]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -61211,7 +61211,7 @@
     <edge source="3124363628" target="3124365174" id="0">
       <data key="d9">[307331658, 547438197]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -61233,7 +61233,7 @@
     <edge source="3124365168" target="20965086" id="0">
       <data key="d9">[547441308, 307331662]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d12">Irscher Straße</data>
       <data key="d17">K 10</data>
       <data key="d13">False</data>
@@ -61289,7 +61289,7 @@
     <edge source="3124365174" target="3124363628" id="0">
       <data key="d9">[307331658, 547438197]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
@@ -61503,7 +61503,7 @@
     <edge source="3223010302" target="3541688803" id="0">
       <data key="d9">[391065025, 23323621, 23323622, 347950311, 393316142, 492797016]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">St.-Barbara-Ufer</data>
       <data key="d13">True</data>
@@ -61643,8 +61643,8 @@
     </edge>
     <edge source="3234185705" target="259443312" id="0">
       <data key="d9">[23936508, 81863863]</data>
-      <data key="d10">['residential', 'living_street']</data>
-      <data key="d12">['Athanasius-Straße', 'Stauffenbergstraße']</data>
+      <data key="d10">['living_street', 'residential']</data>
+      <data key="d12">['Stauffenbergstraße', 'Athanasius-Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">302.84089009516197</data>
@@ -61883,7 +61883,7 @@
     <edge source="3253570352" target="260770594" id="0">
       <data key="d9">[728702559, 480070847]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d17">B 268</data>
       <data key="d13">False</data>
@@ -61979,7 +61979,7 @@
     <edge source="3254826020" target="3254826023" id="0">
       <data key="d9">[313972817, 742335473]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zurmaiener Straße</data>
       <data key="d13">True</data>
@@ -62001,7 +62001,7 @@
     <edge source="3254826023" target="5918653976" id="0">
       <data key="d9">[1124824874, 1124824875]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zurmaiener Straße</data>
       <data key="d13">True</data>
@@ -62416,7 +62416,7 @@
     <edge source="3296386863" target="3296399869" id="0">
       <data key="d9">[322844603, 322844597, 322842958, 322844607]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d17">B 422</data>
       <data key="d13">False</data>
@@ -62459,7 +62459,7 @@
     <edge source="3296399869" target="3296386863" id="0">
       <data key="d9">[322844603, 322844597, 322842958, 322844607]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d17">B 422</data>
       <data key="d13">False</data>
@@ -62481,7 +62481,7 @@
     <edge source="3296399870" target="1354570701" id="0">
       <data key="d9">[668625056, 59185473, 551286263, 25440201, 668625072, 322844596, 551286261, 551286262, 24825972]</data>
       <data key="d10">primary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
       <data key="d14">[False, True]</data>
@@ -62587,7 +62587,7 @@
     </edge>
     <edge source="3307717603" target="6261462996" id="0">
       <data key="d9">[316037411, 54968356, 316037413, 316037415, 316037418, 54849072, 26532212]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
       <data key="d12">Hafenstraße</data>
@@ -62785,7 +62785,7 @@
     <edge source="3312613110" target="343600057" id="0">
       <data key="d9">[504763902, 27171051, 290047126, 550497082, 550497083, 504763900, 205357278]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Wasserweg</data>
       <data key="d13">False</data>
@@ -62962,7 +62962,7 @@
     <edge source="3324085541" target="20909476" id="0">
       <data key="d9">[32211116, 364290671]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Metternichstraße</data>
       <data key="d13">False</data>
@@ -63015,7 +63015,7 @@
     <edge source="3325970193" target="5316911380" id="0">
       <data key="d9">[1217863437, 315149398]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Südallee</data>
       <data key="d13">True</data>
@@ -63140,7 +63140,7 @@
     <edge source="3328610218" target="20909587" id="0">
       <data key="d9">[396347959, 43176479]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kaiserstraße</data>
       <data key="d13">True</data>
@@ -63151,7 +63151,7 @@
     </edge>
     <edge source="3344476369" target="9514004957" id="0">
       <data key="d9">[174496203, 173114887]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d12">An der Staustufe</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -63194,7 +63194,7 @@
     <edge source="3356734232" target="2905556124" id="0">
       <data key="d9">[392343517, 315154285, 10565221, 324954486]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Bismarckstraße</data>
       <data key="d13">True</data>
@@ -63303,7 +63303,7 @@
     <edge source="3364334981" target="4647216955" id="0">
       <data key="d9">[688428729, 39173986]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Im Avelertal</data>
       <data key="d13">False</data>
@@ -63432,7 +63432,7 @@
       <data key="d9">[197924155, 24470589]</data>
       <data key="d10">residential</data>
       <data key="d16">20</data>
-      <data key="d12">['Trebetastraße', 'Mariahof']</data>
+      <data key="d12">['Mariahof', 'Trebetastraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">66.05993449901163</data>
@@ -63564,9 +63564,9 @@
     </edge>
     <edge source="3433390208" target="260770658" id="0">
       <data key="d9">[24045779, 336282265, 336282266, 580546362, 583898686]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
-      <data key="d12">['Peter-Scholzen-Straße', 'Wilhelm-Deuser-Straße']</data>
+      <data key="d12">['Wilhelm-Deuser-Straße', 'Peter-Scholzen-Straße']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">465.7772514229441</data>
@@ -63575,7 +63575,7 @@
     </edge>
     <edge source="3433515363" target="60356461" id="0">
       <data key="d9">[23572652, 75512067, 20001908, 23572653]</data>
-      <data key="d10">['unclassified', 'primary_link']</data>
+      <data key="d10">['primary_link', 'unclassified']</data>
       <data key="d11">1</data>
       <data key="d12">In den Moselauen</data>
       <data key="d13">True</data>
@@ -63696,7 +63696,7 @@
     <edge source="3433551702" target="7555900333" id="0">
       <data key="d9">[808005832, 1445317008]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Im Speyer</data>
       <data key="d13">False</data>
@@ -63843,7 +63843,7 @@
     </edge>
     <edge source="3470751436" target="295143609" id="0">
       <data key="d9">[339863241, 32341137]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">1</data>
       <data key="d12">Im Dreier</data>
       <data key="d13">False</data>
@@ -63944,7 +63944,7 @@
     <edge source="3488893759" target="2295721712" id="0">
       <data key="d9">[341802497, 113557730, 113557729, 383652962, 341802481, 341802489, 38777372, 38777373]</data>
       <data key="d10">primary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">70</data>
       <data key="d17">B 53</data>
       <data key="d13">False</data>
@@ -64012,7 +64012,7 @@
     <edge source="3488893783" target="1064949943" id="0">
       <data key="d9">[341802498, 341807219, 341802493]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d12">Eltzstraße</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -64100,7 +64100,7 @@
     <edge source="3488897502" target="2199399947" id="0">
       <data key="d9">[209749265, 668631422, 668631421, 341802494]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d12">Eltzstraße</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -64221,7 +64221,7 @@
     <edge source="3500881566" target="6199009618" id="0">
       <data key="d9">[662137426, 343204844, 48963487]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -64333,7 +64333,7 @@
     <edge source="3500881586" target="206122804" id="0">
       <data key="d9">[343204828, 343204836, 343204831]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Diedenhofener Straße</data>
       <data key="d13">False</data>
@@ -65046,7 +65046,7 @@
       <data key="d9">[660170152, 660170157, 345025743]</data>
       <data key="d10">secondary</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '100']</data>
+      <data key="d16">['100', '50']</data>
       <data key="d13">False</data>
       <data key="d17">L 43</data>
       <data key="d14">True</data>
@@ -65367,7 +65367,7 @@
     </edge>
     <edge source="3702183953" target="4398612754" id="0">
       <data key="d9">[22958186, 763227628]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">Benediktinerstraße</data>
       <data key="d13">False</data>
@@ -65493,7 +65493,7 @@
       <data key="d9">[550537408, 550537409, 8069285, 1584016683, 10577389, 137806546, 550537407]</data>
       <data key="d10">['primary', 'motorway']</data>
       <data key="d11">2</data>
-      <data key="d16">['60', '50', '80', '100']</data>
+      <data key="d16">['60', '80', '100', '50']</data>
       <data key="d13">True</data>
       <data key="d17">['B 49', 'A 602']</data>
       <data key="d14">False</data>
@@ -65505,7 +65505,7 @@
       <data key="d9">[1582002625, 10504165, 1584003462, 158683911, 550537406]</data>
       <data key="d10">motorway_link</data>
       <data key="d11">['2', '1']</data>
-      <data key="d16">['50', '100', 'none']</data>
+      <data key="d16">['100', '50', 'none']</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
       <data key="d15">197.1917237971601</data>
@@ -65535,7 +65535,7 @@
       <data key="d10">residential</data>
       <data key="d11">1</data>
       <data key="d16">30</data>
-      <data key="d12">['Moselstraße', 'Pferdemarkt']</data>
+      <data key="d12">['Pferdemarkt', 'Moselstraße']</data>
       <data key="d13">True</data>
       <data key="d14">False</data>
       <data key="d15">161.2198659462347</data>
@@ -65577,8 +65577,8 @@
       <data key="d9">[338043808, 429156968, 29236585, 29236586, 517009490, 125663442, 1028118461, 1028118462, 338043807]</data>
       <data key="d10">primary</data>
       <data key="d11">2</data>
-      <data key="d16">['50', '70']</data>
-      <data key="d12">['Zewener Straße', 'Wasserbilliger Straße']</data>
+      <data key="d16">['70', '50']</data>
+      <data key="d12">['Wasserbilliger Straße', 'Zewener Straße']</data>
       <data key="d17">B 49</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -65598,7 +65598,7 @@
     <edge source="3869624169" target="1474374157" id="0">
       <data key="d9">[383652966, 149550247, 1496560265, 741644693, 741644694, 25440760, 25440507, 355040575]</data>
       <data key="d10">primary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">['100', '70']</data>
       <data key="d17">B 53</data>
       <data key="d13">False</data>
@@ -65621,7 +65621,7 @@
     <edge source="3889178192" target="247373153" id="0">
       <data key="d9">[475466540, 386966159, 386966164, 459124021, 459124023, 459125720, 459124025]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['5', '3', '4', '2']</data>
+      <data key="d11">['4', '2', '3', '5']</data>
       <data key="d16">50</data>
       <data key="d12">Nordallee</data>
       <data key="d13">False</data>
@@ -65723,7 +65723,7 @@
     </edge>
     <edge source="3911731654" target="3911732972" id="0">
       <data key="d9">[686396323, 1106419583]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">30</data>
       <data key="d12">Gustave-Eiffel-Straße</data>
       <data key="d19">5.5</data>
@@ -65752,7 +65752,7 @@
     </edge>
     <edge source="3911732972" target="3911731654" id="0">
       <data key="d9">[686396323, 1106419583]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Gustave-Eiffel-Straße</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -65869,7 +65869,7 @@
     <edge source="3912354378" target="421480171" id="0">
       <data key="d9">[329160049, 383652999]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -65976,7 +65976,7 @@
     <edge source="3932837890" target="6674022034" id="0">
       <data key="d9">[709950238, 709950239, 23914054, 709950230]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Oswald-von-Nell-Breuning-Allee</data>
       <data key="d13">False</data>
@@ -66083,7 +66083,7 @@
     <edge source="3997715996" target="4002947212" id="0">
       <data key="d9">[739662243, 397502477]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Alte Monaiser Straße</data>
       <data key="d13">False</data>
@@ -66135,9 +66135,9 @@
     <edge source="4002947209" target="5457527781" id="0">
       <data key="d9">[739662242, 19882307, 9875246]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">50</data>
-      <data key="d12">['Gottbillstraße', 'Alte Monaiser Straße']</data>
+      <data key="d12">['Alte Monaiser Straße', 'Gottbillstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">111.25504139558481</data>
@@ -66197,7 +66197,7 @@
     <edge source="4002947212" target="3997715996" id="0">
       <data key="d9">[739662243, 397502477]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Alte Monaiser Straße</data>
       <data key="d13">False</data>
@@ -66771,7 +66771,7 @@
       <data key="d9">[33837360, 442154824]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Schlesienstraße', 'Dammstraße']</data>
+      <data key="d12">['Dammstraße', 'Schlesienstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">478.8800602476406</data>
@@ -66799,7 +66799,7 @@
     <edge source="4398492354" target="4398492341" id="0">
       <data key="d9">[442154824, 33837360]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Schlesienstraße', 'Dammstraße']</data>
+      <data key="d12">['Dammstraße', 'Schlesienstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">478.88006024764064</data>
@@ -66906,7 +66906,7 @@
     </edge>
     <edge source="4398612754" target="3702183953" id="0">
       <data key="d9">[22958186, 763227628]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Benediktinerstraße</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -66916,7 +66916,7 @@
     </edge>
     <edge source="4398612754" target="246827876" id="0">
       <data key="d9">[810771872, 763227628]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Benediktinerstraße</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -67120,7 +67120,7 @@
     <edge source="4450647460" target="2022645858" id="0">
       <data key="d9">[448005715, 191675332]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Kyllstraße', 'Schiffen Äcken']</data>
+      <data key="d12">['Schiffen Äcken', 'Kyllstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">49.41289292656165</data>
@@ -67181,7 +67181,7 @@
     <edge source="4477022275" target="564725715" id="0">
       <data key="d9">[371991256, 44426517]</data>
       <data key="d10">residential</data>
-      <data key="d12">['Breitenbachstraße', 'Lindenplatz']</data>
+      <data key="d12">['Lindenplatz', 'Breitenbachstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">152.55679081083662</data>
@@ -67208,7 +67208,7 @@
     <edge source="4498334296" target="4498339080" id="0">
       <data key="d9">[453027484, 728835676, 453027486, 453027015]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d13">False</data>
       <data key="d17">B 51</data>
@@ -67282,7 +67282,7 @@
     <edge source="4498339069" target="4498339080" id="0">
       <data key="d9">[453027481, 453027483, 453028476, 1587527013]</data>
       <data key="d10">primary</data>
-      <data key="d11">['5', '4']</data>
+      <data key="d11">['4', '5']</data>
       <data key="d16">70</data>
       <data key="d17">B 51</data>
       <data key="d13">False</data>
@@ -67314,7 +67314,7 @@
     <edge source="4498339080" target="4498334296" id="0">
       <data key="d9">[453027015, 453027484, 453027486, 728835676]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d17">B 51</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -67325,7 +67325,7 @@
     <edge source="4498349988" target="4498350089" id="0">
       <data key="d9">[453028481, 453028477, 1587527014]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">70</data>
       <data key="d17">B 51</data>
       <data key="d13">False</data>
@@ -67378,7 +67378,7 @@
     <edge source="4498357566" target="4498349988" id="0">
       <data key="d9">[453029072, 1347780721, 1587527015]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">70</data>
       <data key="d17">B 51</data>
       <data key="d13">False</data>
@@ -67560,7 +67560,7 @@
       <data key="d10">primary</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['An der Ehranger Mühle', 'Friedhofstraße']</data>
+      <data key="d12">['Friedhofstraße', 'An der Ehranger Mühle']</data>
       <data key="d13">False</data>
       <data key="d17">B 422</data>
       <data key="d14">[False, True]</data>
@@ -67610,8 +67610,8 @@
     </edge>
     <edge source="4539580113" target="262552395" id="0">
       <data key="d9">[24250466, 24250475]</data>
-      <data key="d10">['residential', 'living_street']</data>
-      <data key="d12">['Lärchenweg', 'Nicetiusstraße']</data>
+      <data key="d10">['living_street', 'residential']</data>
+      <data key="d12">['Nicetiusstraße', 'Lärchenweg']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">234.3857810623585</data>
@@ -67698,7 +67698,7 @@
     <edge source="4580718642" target="20909458" id="0">
       <data key="d9">[462709121, 25858245, 25858246]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Riesling-Weinstraße</data>
       <data key="d13">False</data>
@@ -67880,7 +67880,7 @@
     <edge source="4647216955" target="3364334981" id="0">
       <data key="d9">[688428729, 39173986]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Im Avelertal</data>
       <data key="d13">False</data>
@@ -68003,7 +68003,7 @@
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">2338.8568341173427</data>
-      <data key="d19">['3', '4']</data>
+      <data key="d19">['4', '3']</data>
       <data key="d20">yes</data>
       <data key="d18">LINESTRING (6.6997587 49.7544962, 6.6993293 49.7543919, 6.6991937 49.7543369, 6.6991295 49.754281, 6.6990864 49.7542182, 6.6990088 49.7540722, 6.6986478 49.753453, 6.69853 49.753262, 6.6984287 49.7531757, 6.6983289 49.7531113, 6.6980687 49.7529995, 6.6977219 49.7528918, 6.6973326 49.752851, 6.6971938 49.7528625, 6.6966517 49.7528953, 6.696516 49.7528853, 6.6957208 49.7527274, 6.6948565 49.7524366, 6.6947702 49.7524419, 6.6947347 49.7524718, 6.6947236 49.7525143, 6.6947883 49.7526356, 6.6948628 49.7527552, 6.6950282 49.7529812, 6.6955162 49.7533998, 6.6955725 49.7535634, 6.6956442 49.7537721, 6.6955818 49.7540926, 6.6955636 49.7542774, 6.6955789 49.754373, 6.6956098 49.7544639, 6.6956781 49.7545559, 6.6957827 49.754646, 6.695994 49.7548058, 6.6960081 49.7548487, 6.695984 49.7548826, 6.6959303 49.7548998, 6.6958827 49.754894, 6.6957279 49.7548204, 6.6955937 49.7547716, 6.6954276 49.7547338, 6.6952342 49.7546893, 6.6950436 49.7546361, 6.6949338 49.7545957, 6.6948308 49.75455, 6.6947266 49.7544972, 6.6946158 49.7544373, 6.6942706 49.7542243, 6.6940802 49.7541168, 6.693883 49.7540107, 6.6927975 49.753504, 6.6927592 49.7534997, 6.6927116 49.7534988, 6.6926885 49.7535044, 6.6926735 49.7535134, 6.6926546 49.7535226, 6.6926399 49.7535337, 6.6926298 49.7535456, 6.6926251 49.7535602, 6.6926218 49.7536023, 6.6926258 49.7536431, 6.6926315 49.7536808, 6.6926401 49.7537198, 6.6927116 49.7539447, 6.6927432 49.7540406, 6.6927601 49.7541274, 6.6927592 49.7541844, 6.6927434 49.754232, 6.6926949 49.7543048, 6.6926596 49.7543527, 6.6926372 49.7543681, 6.6926069 49.7543808, 6.6925441 49.7543827, 6.6925165 49.7543728, 6.6924961 49.7543624, 6.6924582 49.7543273, 6.6924218 49.7542912, 6.6922366 49.7541568, 6.6920145 49.7540256, 6.6918161 49.7539239, 6.6916886 49.7538691, 6.6912666 49.7537032, 6.6909207 49.753563, 6.690097 49.7532351, 6.6893268 49.7538207, 6.6890878 49.7540013, 6.6889028 49.7541195, 6.6883508 49.75439, 6.6882037 49.7544443, 6.6879507 49.7545184, 6.6876637 49.7545892, 6.6874416 49.7546386, 6.6866869 49.7547536, 6.6863063 49.7548091, 6.686094 49.7548543, 6.6858626 49.7549146, 6.6856308 49.7549889, 6.685257 49.755148, 6.684946 49.7553063, 6.6844672 49.755585, 6.6839784 49.7558702, 6.6835755 49.7561818, 6.6827092 49.7570286, 6.6820996 49.7576126, 6.682082 49.7576729, 6.6819185 49.7578261, 6.6813848 49.7581953, 6.6808469 49.7585769, 6.6807814 49.7586122, 6.680743 49.7586235, 6.6806989 49.7586103, 6.6805303 49.7585146, 6.6804606 49.7584688)</data>
     </edge>
@@ -68100,7 +68100,7 @@
     <edge source="4914344626" target="4914344637" id="0">
       <data key="d9">[500360352, 500360350, 500360351]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zum Römersprudel</data>
       <data key="d13">False</data>
@@ -68132,7 +68132,7 @@
     <edge source="4914344637" target="4914344626" id="0">
       <data key="d9">[500360352, 500360350, 500360351]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Zum Römersprudel</data>
       <data key="d13">False</data>
@@ -68217,7 +68217,7 @@
     </edge>
     <edge source="4929570357" target="9513937746" id="0">
       <data key="d9">[1032583722, 366234171]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">50</data>
       <data key="d12">Benediktinerstraße</data>
       <data key="d13">False</data>
@@ -68228,7 +68228,7 @@
     <edge source="4948833922" target="41103263" id="0">
       <data key="d9">[5556979, 740847503]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Schönbornstraße</data>
       <data key="d13">False</data>
@@ -68351,7 +68351,7 @@
     <edge source="5014424859" target="20833883" id="0">
       <data key="d9">[512869161, 512869162, 512869164, 22957500]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d13">False</data>
       <data key="d17">L 144</data>
@@ -68362,7 +68362,7 @@
     <edge source="5014424859" target="9588488834" id="0">
       <data key="d9">[512869160, 512869163, 1041507801, 1041507821, 1041507822, 1041507823, 144272504, 131228761, 1041507802, 1041507803]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d13">False</data>
       <data key="d17">L 144</data>
@@ -68455,7 +68455,7 @@
     <edge source="5057849813" target="2108520129" id="0">
       <data key="d9">[518520029, 518520030]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Walramsneustraße</data>
       <data key="d13">False</data>
@@ -68557,7 +68557,7 @@
       <data key="d16">30</data>
       <data key="d12">Medardstraße</data>
       <data key="d13">False</data>
-      <data key="d19">['9.2', '7']</data>
+      <data key="d19">['7', '9.2']</data>
       <data key="d14">[False, True]</data>
       <data key="d15">281.31653844504376</data>
       <data key="d18">LINESTRING (6.6281981 49.7304924, 6.6283386 49.7305732, 6.6284338 49.7306577, 6.6284777 49.7307187, 6.6284898 49.7307572, 6.6284938 49.7308014, 6.6284898 49.7308404, 6.6284801 49.7308801, 6.628466 49.7309143, 6.6284265 49.7309594, 6.6283852 49.7309956, 6.6282558 49.73111, 6.6281787 49.7311802, 6.6281385 49.7312261, 6.6281055 49.7312692, 6.6280711 49.7313278, 6.6280405 49.7314094, 6.6280535 49.7314772, 6.628059 49.7315057, 6.6280634 49.7315252, 6.6281005 49.7317217, 6.6281048 49.73176, 6.6281216 49.7319083, 6.6281394 49.7320647, 6.628148 49.7321408, 6.6281647 49.7322932, 6.6281721 49.7323605, 6.6282123 49.7327269, 6.6282187 49.7327699, 6.6282335 49.73287)</data>
@@ -69165,7 +69165,7 @@
     <edge source="5172636164" target="5181900494" id="0">
       <data key="d9">[533121848, 534278196, 534278198, 61888494]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d17">L 144</data>
       <data key="d13">False</data>
@@ -69328,7 +69328,7 @@
     <edge source="5172636248" target="5172636355" id="0">
       <data key="d9">[533121837, 533121838, 533121839, 533121841, 533121842, 533121843, 533121846]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d13">False</data>
@@ -69491,7 +69491,7 @@
     <edge source="5172636355" target="5172636248" id="0">
       <data key="d9">[533121837, 533121838, 533121839, 533121841, 533121842, 533121843, 533121846]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['4', '3', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d13">False</data>
@@ -69527,7 +69527,7 @@
     <edge source="5181247049" target="277282522" id="0">
       <data key="d9">[533121833, 547438193]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Filscher Wäldchen</data>
       <data key="d13">False</data>
@@ -69590,8 +69590,8 @@
     <edge source="5181247067" target="1102913770" id="0">
       <data key="d9">[29283634, 534197250, 534197246, 534197247]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d13">False</data>
       <data key="d17">L 143</data>
       <data key="d14">True</data>
@@ -69703,7 +69703,7 @@
     </edge>
     <edge source="5181900460" target="277282522" id="0">
       <data key="d9">[25442784, 534278170, 534278171]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d12">Am Forst</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -69785,7 +69785,7 @@
     <edge source="5181900494" target="5172636164" id="0">
       <data key="d9">[533121848, 534278196, 61888494, 534278198]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">L 144</data>
@@ -69862,7 +69862,7 @@
     <edge source="5188754889" target="318550725" id="0">
       <data key="d9">[407197536, 778831393, 535270947, 345041316, 535270952, 535270963, 498116473, 407197533]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">B 51</data>
@@ -69894,8 +69894,8 @@
     <edge source="5217907266" target="9604788316" id="0">
       <data key="d9">[1043635936, 1043635931, 374417276, 1043635934]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['4', '2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Pellinger Straße</data>
       <data key="d17">B 268</data>
       <data key="d13">False</data>
@@ -69980,7 +69980,7 @@
     <edge source="5280045802" target="5835902299" id="0">
       <data key="d9">[388719251, 617353437, 617353438, 617353439]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Bobinethöfe', 'Peter-Molz-Straße']</data>
+      <data key="d12">['Peter-Molz-Straße', 'Bobinethöfe']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">604.0113900727487</data>
@@ -70583,7 +70583,7 @@
     <edge source="5289721787" target="20835220" id="0">
       <data key="d9">[1369394808, 1467699070, 10565647]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Riesling-Weinstraße</data>
       <data key="d13">False</data>
@@ -70756,7 +70756,7 @@
     </edge>
     <edge source="5299242351" target="260770695" id="0">
       <data key="d9">[24045754, 24045755]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Fritz-Quant-Straße</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -70934,7 +70934,7 @@
       <data key="d16">30</data>
       <data key="d12">Thyrsusstraße</data>
       <data key="d13">False</data>
-      <data key="d19">['5', '7.5']</data>
+      <data key="d19">['7.5', '5']</data>
       <data key="d14">False</data>
       <data key="d15">259.39992971795704</data>
       <data key="d18">LINESTRING (6.6641257 49.7676249, 6.6640618 49.7676429, 6.6640194 49.7676466, 6.6639607 49.7676442, 6.6634826 49.7675617, 6.6633953 49.7675475, 6.6625896 49.7674161, 6.6624633 49.7673835, 6.6623789 49.7673556, 6.6623346 49.7673375, 6.6622831 49.7673147, 6.6620581 49.7672674, 6.6619145 49.7672369, 6.6617086 49.7671945, 6.6606856 49.7669811)</data>
@@ -71055,7 +71055,7 @@
     <edge source="5318523209" target="2293687135" id="0">
       <data key="d9">[173469513, 550676587, 1584537965]</data>
       <data key="d10">motorway</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">80</data>
       <data key="d13">True</data>
       <data key="d17">A 64a</data>
@@ -71771,7 +71771,7 @@
       <data key="d10">unclassified</data>
       <data key="d11">['4', '3']</data>
       <data key="d16">50</data>
-      <data key="d12">['Gottbillstraße', 'Alte Monaiser Straße']</data>
+      <data key="d12">['Alte Monaiser Straße', 'Gottbillstraße']</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
       <data key="d15">111.2550413955848</data>
@@ -71828,7 +71828,7 @@
     <edge source="5459593591" target="3500849569" id="0">
       <data key="d9">[343204834, 343201295]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -71892,7 +71892,7 @@
     <edge source="5835902299" target="5280045802" id="0">
       <data key="d9">[388719251, 617353437, 617353438, 617353439]</data>
       <data key="d10">living_street</data>
-      <data key="d12">['Bobinethöfe', 'Peter-Molz-Straße']</data>
+      <data key="d12">['Peter-Molz-Straße', 'Bobinethöfe']</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
       <data key="d15">604.0113900727486</data>
@@ -71921,7 +71921,7 @@
     <edge source="5916719104" target="59849353" id="0">
       <data key="d9">[662137441, 662137442, 662137446, 662137427, 662137439]</data>
       <data key="d10">residential</data>
-      <data key="d11">['5', '3', '4', '2']</data>
+      <data key="d11">['4', '2', '3', '5']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -72008,7 +72008,7 @@
       <data key="d16">30</data>
       <data key="d12">Nikolaus-Leis-Straße</data>
       <data key="d13">True</data>
-      <data key="d19">['5', '6.6', '6.3']</data>
+      <data key="d19">['6.3', '6.6', '5']</data>
       <data key="d14">False</data>
       <data key="d15">306.23859514544864</data>
       <data key="d18">LINESTRING (6.6448289 49.7686578, 6.6447705 49.7686926, 6.6447363 49.7687181, 6.6447088 49.7687623, 6.6446947 49.7688069, 6.6447021 49.7688485, 6.6447189 49.7688836, 6.6447457 49.7689182, 6.6447785 49.7689399, 6.6448087 49.7689485, 6.6448644 49.7689472, 6.6449402 49.7689451, 6.6450119 49.7689633, 6.6450441 49.7689897, 6.6450595 49.7690213, 6.6450622 49.7690507, 6.6450528 49.7690837, 6.6450246 49.7691109, 6.6449918 49.7691257, 6.6449643 49.7691326, 6.6449308 49.7691378, 6.6448999 49.7691365, 6.644861 49.7691274, 6.6448127 49.7691036, 6.6447692 49.7690698, 6.6447309 49.7690265, 6.644684 49.768978, 6.644621 49.7689303, 6.6445526 49.7688944, 6.6444909 49.7688762, 6.6440081 49.7687857, 6.6438264 49.7687424, 6.64364 49.7686965, 6.6434569 49.7686462, 6.6432819 49.7685934, 6.6431344 49.7685401, 6.6429439 49.7684756, 6.6427595 49.7684128, 6.6426221 49.7683703, 6.6425128 49.7683331, 6.6425221 49.7682668, 6.6425309 49.7682183, 6.6425305 49.7681851, 6.6425181 49.7681555, 6.642474 49.7680915)</data>
@@ -72070,7 +72070,7 @@
     <edge source="6199009588" target="3500881570" id="0">
       <data key="d9">[343206593, 429156971]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -72125,8 +72125,8 @@
     <edge source="6199009602" target="1124906680" id="0">
       <data key="d9">[739649928, 248260814, 125663439]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
       <data key="d17">B 49</data>
@@ -72258,7 +72258,7 @@
     <edge source="6261406057" target="571363040" id="0">
       <data key="d9">[134266572, 668625037, 316044951, 316044953, 668625053]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '4', '2']</data>
+      <data key="d11">['4', '2', '3']</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
       <data key="d14">[False, True]</data>
@@ -72370,7 +72370,7 @@
     </edge>
     <edge source="6261462932" target="12076236379" id="0">
       <data key="d9">[38787824, 1319278217]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">1</data>
       <data key="d12">Eltzstraße</data>
       <data key="d13">True</data>
@@ -72394,7 +72394,7 @@
     <edge source="6261462965" target="536362439" id="0">
       <data key="d9">[26532213, 668631429]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Hafenstraße</data>
       <data key="d13">False</data>
@@ -72415,7 +72415,7 @@
     </edge>
     <edge source="6261462996" target="3307717603" id="0">
       <data key="d9">[316037411, 54968356, 316037413, 316037415, 316037418, 54849072, 26532212]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d11">2</data>
       <data key="d16">50</data>
       <data key="d12">Hafenstraße</data>
@@ -72526,17 +72526,17 @@
       <data key="d10">unclassified</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Metternichstraße', 'Ohmstraße']</data>
+      <data key="d12">['Ohmstraße', 'Metternichstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">930.6003014809152</data>
-      <data key="d19">['9', '8.5']</data>
+      <data key="d19">['8.5', '9']</data>
       <data key="d18">LINESTRING (6.6823067 49.7759312, 6.6823268 49.7758792, 6.6823483 49.7758285, 6.6823871 49.7757632, 6.6826165 49.775486, 6.6829684 49.7750606, 6.6833649 49.7745813, 6.6835236 49.7743894, 6.6835432 49.774348, 6.6835499 49.774309, 6.6835533 49.7742721, 6.6835493 49.7742328, 6.6835258 49.7741543, 6.6833299 49.773753, 6.6832159 49.7735373, 6.683169 49.7734655, 6.6830573 49.7733277, 6.6828922 49.7731743, 6.6827264 49.7730437, 6.6826299 49.77297, 6.6825279 49.7729124, 6.6824659 49.7728828, 6.6823858 49.7728445, 6.6822195 49.7727708, 6.6819089 49.7726531, 6.6818039 49.7726135, 6.6817322 49.7725865, 6.6816951 49.7725725, 6.6814457 49.7724911, 6.681356 49.7724595, 6.6803609 49.7721151, 6.6768693 49.7708884, 6.6766605 49.770815, 6.6765694 49.7707848, 6.6763895 49.7707199, 6.6762647 49.7706764, 6.6760231 49.7705923, 6.6757874 49.7705089)</data>
     </edge>
     <edge source="6449281569" target="1635678540" id="0">
       <data key="d9">[331981514, 687923140]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ruwerer Straße</data>
       <data key="d13">False</data>
@@ -72792,7 +72792,7 @@
     <edge source="6672669565" target="6674022039" id="0">
       <data key="d9">[709950241, 390113627]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Oswald-von-Nell-Breuning-Allee</data>
       <data key="d13">False</data>
@@ -72868,7 +72868,7 @@
     <edge source="6672685889" target="263008397" id="0">
       <data key="d9">[709802212, 709802206]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Am Mariahof</data>
       <data key="d13">False</data>
@@ -73278,7 +73278,7 @@
     <edge source="6674022034" target="3932837890" id="0">
       <data key="d9">[23914054, 709950230, 709950238, 709950239]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Oswald-von-Nell-Breuning-Allee</data>
       <data key="d13">False</data>
@@ -73344,7 +73344,7 @@
     <edge source="6674022039" target="6672669565" id="0">
       <data key="d9">[709950241, 390113627]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Oswald-von-Nell-Breuning-Allee</data>
       <data key="d13">False</data>
@@ -73399,7 +73399,7 @@
       <data key="d16">['50', '30']</data>
       <data key="d12">['Am Mattheiser Wald', 'Albert-Camus-Allee']</data>
       <data key="d13">False</data>
-      <data key="d19">['3.4', '6.4']</data>
+      <data key="d19">['6.4', '3.4']</data>
       <data key="d14">[False, True]</data>
       <data key="d15">145.4964813592093</data>
       <data key="d18">LINESTRING (6.6313565 49.7216109, 6.6313156 49.7214373, 6.6312801 49.7212869, 6.6312435 49.7211317, 6.6311758 49.7208447, 6.6311703 49.720797, 6.6311504 49.7206236, 6.6311395 49.7204892, 6.6311959 49.7203982, 6.6312804 49.720341)</data>
@@ -73462,7 +73462,7 @@
     <edge source="6827641965" target="321745322" id="0">
       <data key="d9">[728762249, 432521915, 24045742, 55606335]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d13">False</data>
       <data key="d17">B 268</data>
@@ -73504,7 +73504,7 @@
     <edge source="6896679238" target="240736761" id="0">
       <data key="d9">[546384738, 546384732, 1203970973, 837801839]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2', '1']</data>
+      <data key="d11">['2', '3', '1']</data>
       <data key="d16">50</data>
       <data key="d12">Im Speyer</data>
       <data key="d13">True</data>
@@ -73525,7 +73525,7 @@
     <edge source="6923580975" target="208540648" id="0">
       <data key="d9">[739453978, 179237725]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Teichweg</data>
       <data key="d13">False</data>
@@ -73593,7 +73593,7 @@
     <edge source="6923618597" target="208540648" id="0">
       <data key="d9">[383652988, 383652990]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -73627,7 +73627,7 @@
     <edge source="6923618609" target="207507583" id="0">
       <data key="d9">[739453984, 106278702]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Eisenbahnstraße</data>
       <data key="d13">False</data>
@@ -73766,7 +73766,7 @@
     <edge source="6925602809" target="1270796523" id="0">
       <data key="d9">[48963492, 566777789]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Gottbillstraße</data>
       <data key="d13">False</data>
@@ -73797,7 +73797,7 @@
     <edge source="6926348177" target="6926349149" id="0">
       <data key="d9">[1176571842, 20148322, 739734796, 739734797, 154702991]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d12">Hornstraße</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -73896,7 +73896,7 @@
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">186.32419266067393</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d18">LINESTRING (6.6226402 49.7527603, 6.6226081 49.7527809, 6.6225856 49.7527998, 6.6225665 49.752823, 6.6225564 49.7528416, 6.6225509 49.7528628, 6.6225483 49.7528927, 6.6225458 49.7531011, 6.6225992 49.7536383, 6.6226052 49.7536987, 6.6226264 49.7539342, 6.6226467 49.7540938, 6.6226685 49.7542189, 6.6226826 49.7543038, 6.6226953 49.7543606, 6.6226989 49.7543779, 6.6227037 49.7544015, 6.6227021 49.7544134)</data>
     </edge>
     <edge source="6926349149" target="9265904898" id="0">
@@ -74230,9 +74230,9 @@
     <edge source="6942764095" target="9265904912" id="0">
       <data key="d9">[22960066, 739734792, 741631090, 741631091, 30039645]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
-      <data key="d12">['Martinerfeld', 'Aachener Straße']</data>
+      <data key="d12">['Aachener Straße', 'Martinerfeld']</data>
       <data key="d13">False</data>
       <data key="d17">B 51</data>
       <data key="d14">[False, True]</data>
@@ -74326,7 +74326,7 @@
     </edge>
     <edge source="7069892524" target="294756073" id="0">
       <data key="d9">[19846651, 26839231]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d16">5</data>
       <data key="d12">Pestalozzistraße</data>
       <data key="d13">False</data>
@@ -74359,7 +74359,7 @@
     <edge source="7371334789" target="3255265239" id="0">
       <data key="d9">[1124824872, 1124824873, 319113148]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">['Zurmaiener Straße', 'Ascoli Piceno Straße']</data>
       <data key="d13">True</data>
@@ -74371,8 +74371,8 @@
     <edge source="7529632906" target="247385606" id="0">
       <data key="d9">[131543339, 741640085, 741640086, 741640087, 741640088, 355040574]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['30', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '30']</data>
       <data key="d13">False</data>
       <data key="d17">B 53</data>
       <data key="d14">[False, True]</data>
@@ -74422,7 +74422,7 @@
       <data key="d10">tertiary</data>
       <data key="d11">2</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Eurener Straße', 'Eisenbahnstraße']</data>
+      <data key="d12">['Eisenbahnstraße', 'Eurener Straße']</data>
       <data key="d17">K 4</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -74456,7 +74456,7 @@
       <data key="d10">tertiary</data>
       <data key="d11">2</data>
       <data key="d16">['100', '50', '30']</data>
-      <data key="d12">['Herresthal', 'Herresthaler Straße']</data>
+      <data key="d12">['Herresthaler Straße', 'Herresthal']</data>
       <data key="d17">K 1</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -74569,7 +74569,7 @@
     <edge source="7555900333" target="3433551702" id="0">
       <data key="d9">[1445317008, 808005832]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Im Speyer</data>
       <data key="d13">False</data>
@@ -74732,7 +74732,7 @@
     <edge source="7889437808" target="2728287914" id="0">
       <data key="d9">[267364325, 22923765, 267364326]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Krahnenufer</data>
       <data key="d13">True</data>
@@ -75051,7 +75051,7 @@
     <edge source="8401544671" target="8401544670" id="0">
       <data key="d9">[904660049, 904660050]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Metzer Allee</data>
       <data key="d13">False</data>
@@ -75106,7 +75106,7 @@
     <edge source="8401565337" target="20834540" id="0">
       <data key="d9">[904660067, 904660075, 904660076, 904660081, 904660083]</data>
       <data key="d10">tertiary</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">['50', '30']</data>
       <data key="d12">Spitzmühle</data>
       <data key="d13">False</data>
@@ -75308,7 +75308,7 @@
     <edge source="9051264526" target="3258309960" id="0">
       <data key="d9">[319420048, 324029018]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Katharinenufer</data>
       <data key="d13">True</data>
@@ -75391,7 +75391,7 @@
     <edge source="9265904903" target="20834070" id="0">
       <data key="d9">[1004246096, 8069945, 8069947, 308038758]</data>
       <data key="d10">unclassified</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Römerbrücke</data>
       <data key="d13">False</data>
@@ -75403,9 +75403,9 @@
     <edge source="9265904912" target="6942764095" id="0">
       <data key="d9">[22960066, 739734792, 741631090, 741631091, 30039645]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
-      <data key="d12">['Martinerfeld', 'Aachener Straße']</data>
+      <data key="d12">['Aachener Straße', 'Martinerfeld']</data>
       <data key="d13">False</data>
       <data key="d17">B 51</data>
       <data key="d14">[False, True]</data>
@@ -75427,8 +75427,8 @@
     <edge source="9348725388" target="285606213" id="0">
       <data key="d9">[334531458, 377449315, 26570692, 24699209, 145719657, 334531467, 136858826, 145719664, 136853725]</data>
       <data key="d10">tertiary</data>
-      <data key="d16">['30', '50', '100']</data>
-      <data key="d12">['Herresthal', 'Waldstraße']</data>
+      <data key="d16">['100', '50', '30']</data>
+      <data key="d12">['Waldstraße', 'Herresthal']</data>
       <data key="d17">K 2</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -75469,8 +75469,8 @@
     <edge source="9348725413" target="7555900257" id="0">
       <data key="d9">[1013317092, 1013317093, 334531469, 31651640, 27466776]</data>
       <data key="d10">tertiary</data>
-      <data key="d16">['30', '50', '100']</data>
-      <data key="d12">['Herresthal', 'Herresthaler Straße']</data>
+      <data key="d16">['100', '50', '30']</data>
+      <data key="d12">['Herresthaler Straße', 'Herresthal']</data>
       <data key="d17">K 1</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -75491,7 +75491,7 @@
       <data key="d9">[8604285, 184023742, 451189919]</data>
       <data key="d10">residential</data>
       <data key="d16">30</data>
-      <data key="d12">['Riverisstraße', 'Am Grüneberg']</data>
+      <data key="d12">['Am Grüneberg', 'Riverisstraße']</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
       <data key="d15">1717.9576845380957</data>
@@ -75513,7 +75513,7 @@
     <edge source="9400956266" target="201402022" id="0">
       <data key="d9">[723582528, 31364346, 468406355]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Ruwerer Straße</data>
       <data key="d17">L 145</data>
@@ -75827,7 +75827,7 @@
     </edge>
     <edge source="9513937746" target="4929570357" id="0">
       <data key="d9">[1032583722, 366234171]</data>
-      <data key="d10">['residential', 'living_street']</data>
+      <data key="d10">['living_street', 'residential']</data>
       <data key="d12">Benediktinerstraße</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -75893,7 +75893,7 @@
     </edge>
     <edge source="9514004957" target="3344476369" id="0">
       <data key="d9">[174496203, 173114887]</data>
-      <data key="d10">['residential', 'unclassified']</data>
+      <data key="d10">['unclassified', 'residential']</data>
       <data key="d16">10</data>
       <data key="d12">An der Staustufe</data>
       <data key="d13">False</data>
@@ -76206,7 +76206,7 @@
     <edge source="9588488758" target="482373525" id="0">
       <data key="d9">[383652982, 547443543, 43950239]</data>
       <data key="d10">secondary</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Gustav-Heinemann-Straße</data>
       <data key="d13">False</data>
       <data key="d14">[False, True]</data>
@@ -76237,7 +76237,7 @@
     <edge source="9588488793" target="3501606555" id="0">
       <data key="d9">[1041507818, 6073418]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Gustav-Heinemann-Straße</data>
       <data key="d13">True</data>
@@ -76259,7 +76259,7 @@
     <edge source="9588488833" target="20833888" id="0">
       <data key="d9">[146782328, 48289916, 6073583]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d17">L 144</data>
@@ -76293,7 +76293,7 @@
     <edge source="9588488834" target="5014424859" id="0">
       <data key="d9">[131228761, 512869160, 512869163, 1041507821, 1041507822, 1041507823, 144272504, 1041507801, 1041507802, 1041507803]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Kohlenstraße</data>
       <data key="d17">L 144</data>
@@ -76571,7 +76571,7 @@
     <edge source="9590032632" target="9590032644" id="0">
       <data key="d9">[1041692282, 1041692283]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d17">L 48</data>
       <data key="d13">False</data>
@@ -76591,8 +76591,8 @@
     <edge source="9590032644" target="9590032693" id="0">
       <data key="d9">[32111026, 23068902]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Meilenstraße</data>
       <data key="d17">L 48</data>
       <data key="d13">False</data>
@@ -76603,7 +76603,7 @@
     <edge source="9590032644" target="9590032632" id="0">
       <data key="d9">[1041692282, 1041692283]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d17">L 48</data>
       <data key="d13">False</data>
@@ -76625,8 +76625,8 @@
     <edge source="9590032693" target="9590032644" id="0">
       <data key="d9">[32111026, 23068902]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Meilenstraße</data>
       <data key="d17">L 48</data>
       <data key="d13">False</data>
@@ -76719,7 +76719,7 @@
       <data key="d9">[161572603, 23068901]</data>
       <data key="d10">secondary</data>
       <data key="d16">50</data>
-      <data key="d12">['Koblenzer Straße', 'Quinter Straße']</data>
+      <data key="d12">['Quinter Straße', 'Koblenzer Straße']</data>
       <data key="d17">L 48</data>
       <data key="d13">False</data>
       <data key="d14">True</data>
@@ -76954,8 +76954,8 @@
     <edge source="9604788316" target="5217907266" id="0">
       <data key="d9">[1043635936, 1043635931, 374417276, 1043635934]</data>
       <data key="d10">primary</data>
-      <data key="d11">['4', '3', '2']</data>
-      <data key="d16">['50', '70']</data>
+      <data key="d11">['4', '2', '3']</data>
+      <data key="d16">['70', '50']</data>
       <data key="d12">Pellinger Straße</data>
       <data key="d13">False</data>
       <data key="d17">B 268</data>
@@ -77007,7 +77007,7 @@
       <data key="d9">[1052731226, 1052731227, 162582670]</data>
       <data key="d10">tertiary</data>
       <data key="d16">['50', '30']</data>
-      <data key="d12">['Auf Schwarzfeld', 'Im Paulinsgarten']</data>
+      <data key="d12">['Im Paulinsgarten', 'Auf Schwarzfeld']</data>
       <data key="d17">K 15</data>
       <data key="d13">False</data>
       <data key="d14">False</data>
@@ -77456,7 +77456,7 @@
     <edge source="11765859771" target="279803147" id="0">
       <data key="d9">[1266744281, 1266744282, 127623014]</data>
       <data key="d10">residential</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">30</data>
       <data key="d12">Böhmerstraße</data>
       <data key="d13">False</data>
@@ -77624,7 +77624,7 @@
     <edge source="12423160577" target="20909458" id="0">
       <data key="d9">[549173936, 145705993, 25858245, 1369394807]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Riesling-Weinstraße</data>
       <data key="d13">False</data>
@@ -78268,7 +78268,7 @@
     <edge source="13417688138" target="3500881562" id="0">
       <data key="d9">[343204832, 142883030]</data>
       <data key="d10">primary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">70</data>
       <data key="d12">Luxemburger Straße</data>
       <data key="d13">True</data>
@@ -78342,7 +78342,7 @@
     <edge source="13617492992" target="20909560" id="0">
       <data key="d9">[504765541, 361575223]</data>
       <data key="d10">secondary</data>
-      <data key="d11">['3', '2']</data>
+      <data key="d11">['2', '3']</data>
       <data key="d16">50</data>
       <data key="d12">Christophstraße</data>
       <data key="d13">True</data>
@@ -78386,7 +78386,7 @@
     <edge source="14390965650" target="3159932091" id="0">
       <data key="d9">[310554976, 1581229393]</data>
       <data key="d10">motorway</data>
-      <data key="d11">['3', '4']</data>
+      <data key="d11">['4', '3']</data>
       <data key="d16">80</data>
       <data key="d13">False</data>
       <data key="d17">A 64a</data>
@@ -78499,7 +78499,7 @@
       <data key="d15">221.15674499731347</data>
       <data key="d18">LINESTRING (6.6658788 49.7729947, 6.6657347 49.7729824, 6.6645356 49.7728745, 6.6642589 49.7728405, 6.6641277 49.77283, 6.66382 49.7728186, 6.6633351 49.7727776, 6.6628426 49.772686)</data>
     </edge>
-    <data key="d0">2026-12-17 18:10:14</data>
+    <data key="d0">2026-12-29 20:10:53</data>
     <data key="d1">OSMnx 2.2.0</data>
     <data key="d2">epsg:4326</data>
     <data key="d3">True</data>
